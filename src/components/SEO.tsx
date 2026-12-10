@@ -124,19 +124,6 @@ const SEO: React.FC<SEOProps> = ({
             "description": "Specialiști în modificări performanță și optimizări auto",
             "url": "https://www.drosuengineering.com",
             "telephone": "+40-726-960-376",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Strada Bujorului 5",
-              "addressLocality": "Râmnicu Vâlcea",
-              "addressRegion": "Vâlcea",
-              "postalCode": "240000",
-              "addressCountry": "RO"
-            },
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 45.1101785,
-              "longitude": 24.3673623
-            },
             "openingHoursSpecification": [
               {
                 "@type": "OpeningHoursSpecification",
@@ -159,13 +146,8 @@ const SEO: React.FC<SEOProps> = ({
               "name": "Romania"
             },
             "serviceArea": {
-              "@type": "GeoCircle",
-              "geoMidpoint": {
-                "@type": "GeoCoordinates",
-                "latitude": 45.1101785,
-                "longitude": 24.3673623
-              },
-              "geoRadius": "50000"
+              "@type": "Country",
+              "name": "Romania"
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
@@ -217,14 +199,6 @@ const SEO: React.FC<SEOProps> = ({
             "telephone": "+40-726-960-376",
             "contactType": "customer service",
             "availableLanguage": ["Romanian", "English"]
-          },
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Strada Bujorului 5",
-            "addressLocality": "Râmnicu Vâlcea",
-            "addressRegion": "Vâlcea",
-            "postalCode": "240000",
-            "addressCountry": "RO"
           }
         })}
       </script>
@@ -309,15 +283,7 @@ const SEO: React.FC<SEOProps> = ({
             "provider": {
               "@type": "LocalBusiness",
               "name": serviceSchema.provider?.name || "DROSU Engineering",
-              "telephone": serviceSchema.provider?.telephone || "+40-726-960-376",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Strada Bujorului 5",
-                "addressLocality": "Râmnicu Vâlcea",
-                "addressRegion": "Vâlcea",
-                "postalCode": "240000",
-                "addressCountry": "RO"
-              }
+              "telephone": serviceSchema.provider?.telephone || "+40-726-960-376"
             },
             "areaServed": {
               "@type": serviceSchema.areaServed === "Country" ? "Country" : "City",

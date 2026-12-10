@@ -12,7 +12,7 @@ const Footer = () => {
           />
           <p className="text-sm leading-relaxed text-demo-dim max-w-[280px]">
             Modificări de performanță pentru stradă și proiecte de curse
-            personalizate. Strada Bujorului 5, Râmnicu Vâlcea, România.
+            personalizate.
           </p>
         </div>
         <div>
@@ -42,12 +42,6 @@ const Footer = () => {
             Contact
           </div>
           <div className="flex flex-col gap-3 text-[15px] text-demo-muted">
-            <a
-              href="mailto:drosucristian10@gmail.com"
-              className="foot-link"
-            >
-              drosucristian10@gmail.com
-            </a>
             <a href="#contact" className="foot-link">
               Solicită o ofertă
             </a>

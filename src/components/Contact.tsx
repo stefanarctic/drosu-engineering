@@ -82,30 +82,6 @@ const Contact = () => {
             </div>
             <div>
               <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
-                Email
-              </div>
-              <a
-                href="mailto:drosucristian10@gmail.com"
-                className="foot-link text-[17px] text-white"
-              >
-                drosucristian10@gmail.com
-              </a>
-            </div>
-            <div>
-              <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
-                Adresă
-              </div>
-              <a
-                href="https://www.google.com/maps/place/Strada+Bujorului+5,+R%C3%A2mnicu+V%C3%A2lcea/@45.1101748,24.3647575,17z"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="foot-link text-[17px] text-white"
-              >
-                Strada Bujorului 5, Râmnicu Vâlcea
-              </a>
-            </div>
-            <div>
-              <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
                 Program
               </div>
               <div className="text-[17px] text-[#D6D6D8]">
