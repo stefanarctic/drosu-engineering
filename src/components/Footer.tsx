@@ -26,6 +26,9 @@ const Footer = () => {
             <a href="/#services" className="foot-link">
               Servicii
             </a>
+            <a href="/#proiecte" className="foot-link">
+              Proiecte
+            </a>
             <a href="/#shop" className="foot-link">
               Shop
             </a>

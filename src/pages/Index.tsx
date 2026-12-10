@@ -6,6 +6,7 @@ import Hero from "@/components/Hero";
 import Capabilities from "@/components/Capabilities";
 import Services from "@/components/Services";
 import Process from "@/components/Process";
+import Projects from "@/components/Projects";
 import Shop from "@/components/Shop";
 import Videos from "@/components/Videos";
 import Blog from "@/components/Blog";
@@ -53,6 +54,7 @@ const Index = () => {
       <Capabilities />
       <Services />
       <Process />
+      <Projects />
       <Shop />
       <Videos />
       <Blog />

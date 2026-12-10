@@ -8,6 +8,7 @@ const navItems = [
   { name: "Acasă", href: "#home" },
   { name: "Despre", href: "#capabilities" },
   { name: "Servicii", href: "#services" },
+  { name: "Proiecte", href: "#proiecte" },
   { name: "Shop", href: "#shop" },
   { name: "Video", href: "#videos" },
   { name: "Blog", href: "#blog" },
@@ -63,8 +64,10 @@ const Header = () => {
       setIsMenuOpen(false);
       return;
     }
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
     setIsMenuOpen(false);
+    window.setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    }, 50);
   };
 
   return (
@@ -81,7 +84,7 @@ const Header = () => {
           <img src={logo} alt="Drosu Engineering" className="h-[34px] w-auto" />
         </a>
 
-        <div className="hidden lg:flex items-center gap-9 text-[15px] tracking-[0.01em]">
+        <div className="hidden lg:flex items-center gap-6 text-[15px] tracking-[0.01em]">
           {navItems.map((item) => {
             const id = item.href.replace("#", "");
             const active = activeId === id;
