@@ -89,8 +89,7 @@ const OptimizareAerodinamica = () => {
           serviceType: "Auto Aerodynamic Optimization",
           areaServed: "Râmnicu Vâlcea",
           provider: {
-            name: "DROSU Engineering",
-            telephone: "+40-726-960-376"
+            name: "DROSU Engineering"
           }
         }}
         faqSchema={faqItems}

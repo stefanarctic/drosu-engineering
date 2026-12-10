@@ -64,24 +64,6 @@ const Contact = () => {
           <div className="mt-11 flex flex-col gap-[26px]">
             <div>
               <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
-                Telefon
-              </div>
-              <a
-                href="tel:+40726960376"
-                className="foot-link text-[17px] text-white"
-                onClick={() => {
-                  trackEvent("phone_click", {
-                    phone_number: "0726960376",
-                    location: "contact_section",
-                  });
-                  trackConversion("phone_call");
-                }}
-              >
-                +40 726 960 376
-              </a>
-            </div>
-            <div>
-              <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
                 Program
               </div>
               <div className="text-[17px] text-[#D6D6D8]">

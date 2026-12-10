@@ -1,4 +1,4 @@
-const YT_URL = "https://www.youtube.com/@DRS_engineering";
+const YT_URL = "https://www.youtube.com/@Drosu_Engineering";
 
 const Videos = () => {
   return (

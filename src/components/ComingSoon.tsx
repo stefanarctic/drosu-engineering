@@ -107,7 +107,7 @@ const ComingSoon = () => {
             asChild
           >
             <a
-              href="https://www.youtube.com/@DrosuEngineering"
+              href="https://www.youtube.com/@Drosu_Engineering"
               target="_blank"
               rel="noopener noreferrer"
             >

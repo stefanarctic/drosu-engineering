@@ -46,7 +46,7 @@ const Footer = () => {
               Solicită o ofertă
             </a>
             <a
-              href="https://www.youtube.com/@DRS_engineering"
+              href="https://www.youtube.com/@Drosu_Engineering"
               target="_blank"
               rel="noopener noreferrer"
               className="foot-link"

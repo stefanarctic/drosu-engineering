@@ -123,7 +123,6 @@ const SEO: React.FC<SEOProps> = ({
             "name": "DROSU Engineering",
             "description": "Specialiști în modificări performanță și optimizări auto",
             "url": "https://www.drosuengineering.com",
-            "telephone": "+40-726-960-376",
             "openingHoursSpecification": [
               {
                 "@type": "OpeningHoursSpecification",
@@ -196,7 +195,6 @@ const SEO: React.FC<SEOProps> = ({
           "numberOfEmployees": "5-10",
           "contactPoint": {
             "@type": "ContactPoint",
-            "telephone": "+40-726-960-376",
             "contactType": "customer service",
             "availableLanguage": ["Romanian", "English"]
           }
@@ -282,8 +280,7 @@ const SEO: React.FC<SEOProps> = ({
             "serviceType": serviceSchema.serviceType,
             "provider": {
               "@type": "LocalBusiness",
-              "name": serviceSchema.provider?.name || "DROSU Engineering",
-              "telephone": serviceSchema.provider?.telephone || "+40-726-960-376"
+              "name": serviceSchema.provider?.name || "DROSU Engineering"
             },
             "areaServed": {
               "@type": serviceSchema.areaServed === "Country" ? "Country" : "City",
