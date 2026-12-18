@@ -8,7 +8,7 @@ const CtaBand = () => {
         </h2>
         <p className="max-w-[520px] mx-auto mt-[22px] text-lg leading-[1.6] text-demo-muted">
           Tell us the platform and the goals. We map the path from baseline to
-          finished build — or help you pick the right parts from the shop.
+          finished build.
         </p>
         <div className="flex flex-col sm:flex-row gap-3.5 justify-center mt-10">
           <a
@@ -16,12 +16,6 @@ const CtaBand = () => {
             className="btn-fill bg-white text-demo-bg font-semibold text-[15px] px-8 py-[15px]"
           >
             Contact us
-          </a>
-          <a
-            href="#services"
-            className="btn-out border border-white/30 text-white font-semibold text-[15px] px-8 py-[15px]"
-          >
-            See the services
           </a>
         </div>
       </div>

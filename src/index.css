@@ -5,6 +5,10 @@
 /* DROSU demo design system — colors in HSL */
 
 @layer base {
+  html {
+    scroll-padding-top: 120px;
+  }
+
   :root {
     --background: 240 5% 5%; /* #0B0B0C */
     --foreground: 0 0% 100%;

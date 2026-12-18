@@ -23,14 +23,14 @@ const Capabilities = () => {
         {items.map((item, i) => (
           <div
             key={item.title}
-            className={`svc p-8 md:p-10 ${
+            className={`svc p-8 md:p-10 text-center ${
               i < items.length - 1 ? "md:border-r border-white/10" : ""
             } border-b md:border-b-0 border-white/10`}
           >
             <div className="font-display font-semibold text-[22px] uppercase tracking-wide mb-4">
               {item.title}
             </div>
-            <div className="svc-bar h-[2px] w-10 bg-demo-accent mb-4 transition-all duration-300" />
+            <div className="svc-bar h-[2px] w-10 bg-demo-accent mb-4 mx-auto transition-all duration-300" />
             <p className="text-[15px] leading-relaxed text-demo-dim">
               {item.desc}
             </p>

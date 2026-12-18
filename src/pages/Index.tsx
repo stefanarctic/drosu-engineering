@@ -3,16 +3,12 @@ import { useLocation } from "react-router-dom";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Capabilities from "@/components/Capabilities";
-import Services from "@/components/Services";
 import Process from "@/components/Process";
 import Projects from "@/components/Projects";
-import Shop from "@/components/Shop";
 import Videos from "@/components/Videos";
-import Blog from "@/components/Blog";
 import CtaBand from "@/components/CtaBand";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import ProductDetailModal from "@/components/ProductDetailModal";
 import SEO from "@/components/SEO";
 
 const Index = () => {
@@ -50,16 +46,12 @@ const Index = () => {
       <Header />
       <Hero />
       <Capabilities />
-      <Services />
       <Process />
       <Projects />
-      <Shop />
       <Videos />
-      <Blog />
       <CtaBand />
       <Contact />
       <Footer />
-      <ProductDetailModal />
     </div>
   );
 };

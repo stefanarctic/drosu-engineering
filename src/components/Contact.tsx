@@ -48,7 +48,7 @@ const Contact = () => {
       id="contact"
       className="border-t border-white/[0.08] bg-demo-deep"
     >
-      <div className="max-w-[1280px] mx-auto px-5 md:px-10 py-20 md:py-[110px] grid grid-cols-1 lg:grid-cols-[1fr_1.1fr] gap-12 lg:gap-20">
+      <div className="max-w-[760px] mx-auto px-5 md:px-10 py-20 md:py-[110px] text-center">
         <div>
           <div className="font-mono text-[12px] tracking-[0.3em] text-demo-accent uppercase mb-[18px]">
             Contact
@@ -56,12 +56,11 @@ const Contact = () => {
           <h2 className="font-display font-bold text-[40px] md:text-[52px] uppercase leading-none">
             Start the build
           </h2>
-          <p className="mt-5 max-w-[400px] text-[17px] leading-[1.6] text-demo-muted">
-            Send the platform and the goals — or check out your parts cart
-            here. We reply with a baseline plan, usually within one working
-            day.
+          <p className="mt-5 max-w-[520px] mx-auto text-[17px] leading-[1.6] text-demo-muted">
+            Send the platform and the goals. We reply with a baseline plan,
+            usually within one working day.
           </p>
-          <div className="mt-11 flex flex-col gap-[26px]">
+          <div className="mt-11 flex flex-col items-center gap-[26px]">
             <div>
               <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
                 Hours
@@ -73,8 +72,8 @@ const Contact = () => {
           </div>
         </div>
 
-        <div className="relative border border-white/10 bg-demo-surface px-6 py-10 md:px-10 md:py-11">
-          <div className="absolute top-0 left-0 w-20 h-1 bg-demo-accent" />
+        <div className="relative mt-12 border border-white/10 bg-demo-surface px-6 py-10 md:px-10 md:py-11 text-left">
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-20 h-1 bg-demo-accent" />
           {submitted ? (
             <div className="min-h-[420px] flex flex-col items-center justify-center text-center gap-4 animate-popin">
               <div className="w-14 h-14 rounded-full border-2 border-demo-accent text-demo-accent flex items-center justify-center text-[26px]">
@@ -157,7 +156,7 @@ const Contact = () => {
                 </label>
                 <textarea
                   rows={5}
-                  placeholder="Power target, street or track, timeline, budget… or add parts to the cart and press Checkout to bring them here."
+                  placeholder="Power target, street or track, timeline, budget…"
                   className={`${fieldClass} resize-y`}
                   value={goals}
                   onChange={(e) => setGoals(e.target.value)}
@@ -165,7 +164,7 @@ const Contact = () => {
               </div>
               <button
                 type="submit"
-                className="btn-fill self-start bg-demo-accent text-white font-semibold text-[15px] px-8 py-[15px] border-0 cursor-pointer"
+                className="btn-fill self-center bg-demo-accent text-white font-semibold text-[15px] px-8 py-[15px] border-0 cursor-pointer"
               >
                 Send message
               </button>

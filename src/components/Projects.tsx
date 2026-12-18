@@ -34,16 +34,16 @@ const Projects = () => {
   return (
     <section
       id="proiecte"
-      className="scroll-mt-[88px] border-t border-white/10"
+      className="border-t border-white/10"
     >
-      <div className="max-w-[1280px] mx-auto px-5 md:px-10 py-20 md:py-[110px]">
+      <div className="max-w-[1100px] mx-auto px-5 md:px-10 py-20 md:py-[110px] text-center">
         <div className="font-mono text-[12px] tracking-[0.28em] text-demo-accent uppercase mb-4">
           Portfolio
         </div>
         <h2 className="font-display font-bold text-[36px] md:text-[52px] uppercase leading-[1.05]">
           Projects
         </h2>
-        <p className="max-w-[620px] mt-[22px] text-lg leading-relaxed text-demo-muted">
+        <p className="max-w-[620px] mx-auto mt-[22px] text-lg leading-relaxed text-demo-muted">
           Cars we have modified — from street builds to race cars. Every new
           project is added to this list.
         </p>
@@ -70,8 +70,8 @@ const Projects = () => {
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </button>
-                <div className="p-8 md:p-10 flex flex-col">
-                  <div className="flex items-center justify-between gap-4">
+                <div className="p-8 md:p-10 flex flex-col items-center text-center">
+                  <div className="flex items-center justify-center gap-4 w-full">
                     <span className="font-mono text-[12px] tracking-[0.18em] text-demo-accent uppercase">
                       {project.category}
                     </span>
@@ -85,11 +85,11 @@ const Projects = () => {
                   <p className="mt-4 text-[16px] leading-relaxed text-demo-muted">
                     {project.summary}
                   </p>
-                  <ul className="mt-6 flex flex-col gap-2.5">
+                  <ul className="mt-6 flex flex-col items-center gap-2.5">
                     {project.work.map((item) => (
                       <li
                         key={item}
-                        className="flex items-center gap-3 text-[14.5px] text-[#D6D6D8]"
+                        className="flex items-center justify-center gap-3 text-[14.5px] text-[#D6D6D8]"
                       >
                         <span className="w-1.5 h-1.5 bg-demo-accent shrink-0" />
                         {item}
@@ -99,7 +99,7 @@ const Projects = () => {
                   <button
                     type="button"
                     onClick={() => show(project)}
-                    className="mt-8 self-start font-semibold text-[14px] text-white"
+                    className="mt-8 font-semibold text-[14px] text-white"
                   >
                     View project →
                   </button>
@@ -179,9 +179,9 @@ const Projects = () => {
                 ))}
               </div>
             )}
-            <div className="p-7 md:p-9">
+            <div className="p-7 md:p-9 text-center">
               <div className="flex items-start justify-between gap-4">
-                <div>
+                <div className="flex-1">
                   <div className="font-mono text-[12px] tracking-[0.18em] text-demo-accent uppercase">
                     {open.category}
                   </div>
@@ -201,14 +201,14 @@ const Projects = () => {
                   ✕
                 </button>
               </div>
-              <p className="mt-4 max-w-[640px] text-[16px] leading-relaxed text-demo-muted">
+              <p className="mt-4 max-w-[640px] mx-auto text-[16px] leading-relaxed text-demo-muted">
                 {open.summary}
               </p>
-              <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <ul className="mt-6 flex flex-col items-center gap-2.5">
                 {open.work.map((item) => (
                   <li
                     key={item}
-                    className="flex items-center gap-3 text-[14.5px] text-[#D6D6D8]"
+                    className="flex items-center justify-center gap-3 text-[14.5px] text-[#D6D6D8]"
                   >
                     <span className="w-1.5 h-1.5 bg-demo-accent shrink-0" />
                     {item}
