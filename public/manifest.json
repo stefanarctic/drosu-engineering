@@ -1,7 +1,7 @@
 {
-  "name": "DROSU Engineering - Atelier Performanță Auto",
+  "name": "DROSU Engineering - Performance Workshop",
   "short_name": "DROSU Engineering",
-  "description": "Specialiști în remapare ECU, modificări performanță și optimizări auto",
+  "description": "ECU remapping, performance modifications and vehicle tuning",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1a1a1a",
@@ -22,6 +22,6 @@
     }
   ],
   "categories": ["automotive", "business", "professional"],
-  "lang": "ro",
+  "lang": "en",
   "dir": "ltr"
 }

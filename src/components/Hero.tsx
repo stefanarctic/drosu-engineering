@@ -8,50 +8,50 @@ const Hero = () => {
     >
       <div>
         <div className="font-mono text-[13px] tracking-[0.32em] text-demo-dim uppercase mb-[30px]">
-          Performanță · Fabricație · Tuning
+          Performance · Fabrication · Tuning
         </div>
         <h1 className="font-display font-bold text-[48px] sm:text-[62px] lg:text-[78px] leading-[0.96] uppercase tracking-[-0.005em]">
-          Mașini de stradă mai rapide.
+          Faster street cars.
           <br />
-          Build-uri de curse{" "}
-          <span className="text-demo-accent">serioase.</span>
+          Serious race{" "}
+          <span className="text-demo-accent">builds.</span>
         </h1>
         <p className="max-w-[480px] mt-7 text-lg leading-relaxed text-demo-muted">
-          Modificăm mașini de stradă pentru performanță măsurabilă — putere,
-          handling, frânare și fiabilitate — și livrăm proiecte de curse
-          personalizate, construite după specificațiile tale.
+          We modify street cars for measurable performance — power, handling,
+          braking and reliability — and deliver custom race projects built to
+          your spec.
         </p>
         <div className="flex flex-col sm:flex-row gap-3.5 mt-10">
           <a
             href="#contact"
             className="btn-fill bg-white text-demo-bg font-semibold text-[15px] px-[30px] py-[15px] text-center"
           >
-            Începe un proiect
+            Start a project
           </a>
           <a
             href="#shop"
             className="btn-out border-white/30 text-white font-semibold text-[15px] px-[30px] py-[15px] text-center"
           >
-            Vezi piesele
+            See the parts
           </a>
         </div>
         <div className="flex flex-wrap gap-8 sm:gap-12 mt-[54px] pt-[30px] border-t border-white/10">
           <div>
             <div className="font-display font-bold text-[38px]">3+</div>
             <div className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase mt-0.5">
-              Ani Motorsport
+              Years in motorsport
             </div>
           </div>
           <div>
             <div className="font-display font-bold text-[38px]">100%</div>
             <div className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase mt-0.5">
-              Verificat pe Dyno
+              Dyno verified
             </div>
           </div>
           <div>
             <div className="font-display font-bold text-[38px]">1:1</div>
             <div className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase mt-0.5">
-              Build-uri Spec
+              Spec builds
             </div>
           </div>
         </div>

@@ -52,9 +52,9 @@ interface SEOProps {
 }
 
 const SEO: React.FC<SEOProps> = ({
-  title = "DROSU Engineering - Atelier Performanță Auto | Modificări & Optimizări",
-  description = "Specialiști în modificări de performanță și optimizări auto. Peste 10 ani experiență, 500+ vehicule optimizate. Consultanță gratuită în Râmnicu Vâlcea.",
-  keywords = "modificări performanță, tuning auto, optimizare motor, suspensie sport, atelier auto râmnicu vâlcea, drosu engineering valcea",
+  title = "DROSU Engineering - Performance Workshop | Modifications & Tuning",
+  description = "Performance modifications and vehicle tuning. Motorsport experience, dyno-verified builds, and custom race projects.",
+  keywords = "performance modifications, car tuning, engine optimization, sport suspension, drosu engineering",
   image = "https://www.drosuengineering.com/og-image.jpg",
   url = "https://www.drosuengineering.com",
   type = "website",
@@ -81,7 +81,7 @@ const SEO: React.FC<SEOProps> = ({
       <meta name="keywords" content={keywords} />
       <meta name="author" content={author} />
       <meta name="robots" content="index, follow" />
-      <meta name="language" content="Romanian" />
+      <meta name="language" content="English" />
       <meta name="revisit-after" content="7 days" />
       
       {/* Canonical URL */}
@@ -95,7 +95,7 @@ const SEO: React.FC<SEOProps> = ({
       <meta property="og:image" content={image} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:locale" content="ro_RO" />
+      <meta property="og:locale" content="en_US" />
       <meta property="og:site_name" content={siteName} />
       
       {/* Twitter */}
@@ -121,7 +121,7 @@ const SEO: React.FC<SEOProps> = ({
             "@context": "https://schema.org",
             "@type": "AutoRepair",
             "name": "DROSU Engineering",
-            "description": "Specialiști în modificări performanță și optimizări auto",
+            "description": "Performance modifications and vehicle tuning",
             "url": "https://www.drosuengineering.com",
             "openingHoursSpecification": [
               {
@@ -150,15 +150,15 @@ const SEO: React.FC<SEOProps> = ({
             },
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Servicii Auto",
+              "name": "Automotive services",
               "itemListElement": [
                 
                 {
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "Modificări Performanță",
-                    "description": "Upgrade-uri pentru performanță superioară"
+                    "name": "Performance modifications",
+                    "description": "Upgrades for stronger, more reliable performance"
                   }
                 },
                 
@@ -190,13 +190,13 @@ const SEO: React.FC<SEOProps> = ({
           "name": "DROSU Engineering",
           "url": "https://www.drosuengineering.com",
           "logo": "https://www.drosuengineering.com/src/assets/drosu-logo.png",
-          "description": "Specialiști în modificări performanță și optimizări auto",
+          "description": "Performance modifications and vehicle tuning",
           "foundingDate": "2014",
           "numberOfEmployees": "5-10",
           "contactPoint": {
             "@type": "ContactPoint",
             "contactType": "customer service",
-            "availableLanguage": ["Romanian", "English"]
+            "availableLanguage": ["English", "Romanian"]
           }
         })}
       </script>
@@ -229,7 +229,7 @@ const SEO: React.FC<SEOProps> = ({
           "datePublished": publishedTime,
           "dateModified": modifiedTime || publishedTime,
           "keywords": keywords,
-          "inLanguage": "ro-RO"
+          "inLanguage": "en-US"
         })}
       </script>
 

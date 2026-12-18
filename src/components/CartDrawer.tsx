@@ -31,13 +31,13 @@ const CartDrawer = () => {
       >
         <div className="flex items-center justify-between px-7 py-5 border-b border-white/10">
           <div className="font-display font-semibold text-xl uppercase">
-            Coșul tău
+            Your cart
           </div>
           <button
             type="button"
             onClick={closeCart}
             className="text-[#5A5A60] hover:text-white text-lg"
-            aria-label="Închide coșul"
+            aria-label="Close cart"
           >
             ✕
           </button>
@@ -45,13 +45,13 @@ const CartDrawer = () => {
 
         {items.length === 0 ? (
           <div className="flex-1 flex flex-col items-center justify-center gap-5 px-7 text-center">
-            <div className="text-demo-muted text-[15px]">Coșul este gol</div>
+            <div className="text-demo-muted text-[15px]">Your cart is empty</div>
             <a
               href="#shop"
               onClick={closeCart}
               className="btn-fill bg-white text-demo-bg font-semibold text-sm px-[26px] py-[13px]"
             >
-              Vezi piesele
+              See the parts
             </a>
           </div>
         ) : (
@@ -71,7 +71,7 @@ const CartDrawer = () => {
                       {it.name}
                     </div>
                     <div className="font-mono text-xs text-demo-dim mt-1">
-                      {formatMoney(it.priceNum)} buc
+                      {formatMoney(it.priceNum)} each
                     </div>
                     <div className="flex items-center gap-3.5 mt-3.5">
                       <div className="flex items-center border border-white/20">
@@ -100,7 +100,7 @@ const CartDrawer = () => {
                     type="button"
                     onClick={() => removeItem(it.id)}
                     className="text-[#5A5A60] hover:text-white text-[15px] self-start p-0.5"
-                    aria-label="Elimină"
+                    aria-label="Remove"
                   >
                     ✕
                   </button>
@@ -121,10 +121,10 @@ const CartDrawer = () => {
                 onClick={checkout}
                 className="btn-fill w-full bg-white text-demo-bg font-semibold text-[15px] py-4"
               >
-                Finalizează
+                Checkout
               </button>
               <div className="text-center font-mono text-[11px] tracking-wide text-demo-dim mt-3">
-                Trimite comanda în formularul de contact
+                Sends the order to the contact form
               </div>
             </div>
           </>

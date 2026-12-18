@@ -1,15 +1,15 @@
 const items = [
   {
-    title: "Performanță Stradă",
-    desc: "Upgrade-uri integrate pentru putere, aderență și utilizare zilnică.",
+    title: "Street performance",
+    desc: "Integrated upgrades for power, grip and daily driving.",
   },
   {
-    title: "Pregătire Circuit",
-    desc: "Siguranță, răcire și setup pentru timpuri de tură consistente.",
+    title: "Track prep",
+    desc: "Safety, cooling and setup for consistent lap times.",
   },
   {
-    title: "Build-uri Custom",
-    desc: "Proiecte one-off, de la concept până la shakedown.",
+    title: "Custom builds",
+    desc: "One-off projects, from concept through shakedown.",
   },
 ];
 

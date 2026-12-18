@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { Button } from "@/components/ui/button";
-import { Car, Zap, CheckCircle, ArrowLeft, Gauge } from "lucide-react";
+import { Car, Zap, CheckCircle, ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useEffect } from "react";
 
@@ -13,89 +13,89 @@ const SuspensieSport = () => {
   }, []);
 
   const features = [
-    "Arcuri sport reglabile pentru handling superior",
-    "Amortizoare reglabile pentru confort și performanță",
-    "Stabilizatoare îmbunătățite pentru stabilitate",
-    "Kit-uri complete de suspensie sport",
-    "Ajustări profesionale pentru curse sau strada",
-    "Upgrade-uri pentru geometrie suspensie"
+    "Adjustable sport springs for better handling",
+    "Adjustable dampers for comfort and performance",
+    "Upgraded anti-roll bars for stability",
+    "Complete sport suspension kits",
+    "Professional setup for track or street",
+    "Suspension geometry upgrades"
   ];
 
   const benefits = [
-    "Handling îmbunătățit în viraje",
-    "Stabilitate crescută la viteze înalte",
-    "Răspuns mai precis la comenzile de direcție",
-    "Reducere semnificativă a ruliului corpului",
-    "Confort optimizat pentru utilizare zilnică",
-    "Performanță superioară pe circuit"
+    "Better handling in corners",
+    "More stability at high speed",
+    "More precise steering response",
+    "A clear reduction in body roll",
+    "Comfort tuned for daily use",
+    "Stronger performance on track"
   ];
 
   const processSteps = [
     {
       step: 1,
-      title: "Evaluare și Consultanță",
-      description: "Analizăm stilul tău de condus și obiectivele pentru a recomanda configurația optimă de suspensie."
+      title: "Assessment",
+      description: "We look at how you drive and what you want, then recommend the right suspension setup."
     },
     {
       step: 2,
-      title: "Selecție Piese",
-      description: "Alegem arcuri, amortizoare și componente de suspensie de la producători de top."
+      title: "Parts selection",
+      description: "We choose springs, dampers and suspension parts from established manufacturers."
     },
     {
       step: 3,
-      title: "Instalare Profesionistă",
-      description: "Echipa noastră instalează și reglează suspensia cu precizie pentru performanță maximă."
+      title: "Professional installation",
+      description: "Our team installs and sets the suspension with precision for maximum performance."
     },
     {
       step: 4,
-      title: "Testare și Fine-tuning",
-      description: "Testăm vehiculul și ajustăm setările pentru a obține comportamentul dorit."
+      title: "Testing and fine-tuning",
+      description: "We test the vehicle and adjust the settings until it behaves the way you want."
     }
   ];
 
   const faqItems = [
     {
-      question: "Ce include un upgrade de suspensie sport?",
-      answer: "Un upgrade complet include arcuri sport, amortizoare reglabile, stabilizatoare îmbunătățite și ajustarea geometriei suspensiei. Poți alege și upgrade-uri parțiale în funcție de buget și nevoi."
+      question: "What does a sport suspension upgrade include?",
+      answer: "A complete upgrade includes sport springs, adjustable dampers, upgraded anti-roll bars and a suspension geometry setup. You can also choose a partial upgrade based on budget and needs."
     },
     {
-      question: "Suspensia sport afectează confortul?",
-      answer: "Suspensiile sport moderne sunt proiectate să ofere un echilibru între performanță și confort. Cu amortizoare reglabile, poți ajusta rigiditatea în funcție de nevoile tale."
+      question: "Does sport suspension affect comfort?",
+      answer: "Modern sport suspensions are designed to balance performance and comfort. With adjustable dampers, you can set the stiffness to suit how you drive."
     },
     {
-      question: "Cât durează instalarea unei suspensii sport?",
-      answer: "Instalarea unei suspensii sport complete durează de obicei 1-2 zile, în funcție de complexitatea vehiculului și de tipul de upgrade-uri alese."
+      question: "How long does a sport suspension installation take?",
+      answer: "A complete sport suspension usually takes 1-2 days, depending on the vehicle and the upgrades you choose."
     },
     {
-      question: "Suspensia sport este legală în România?",
-      answer: "Da, suspensiile sport sunt legale dacă respectă normele RAR și vehiculul trece ITP-ul. Te ajutăm să alegi componente conforme cu legislația română."
+      question: "Is sport suspension legal in Romania?",
+      answer: "Yes, sport suspensions are legal if they meet RAR rules and the vehicle passes the ITP. We help you choose parts that comply with Romanian regulations."
     },
     {
-      question: "Pot folosi mașina cu suspensie sport zilnic?",
-      answer: "Absolut! Suspensiile sport moderne sunt proiectate pentru utilizare zilnică, oferind performanță superioară fără a compromite confortul."
+      question: "Can I use a car with sport suspension every day?",
+      answer: "Yes. Modern sport suspensions are designed for daily use, with stronger performance without giving up comfort."
     }
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="Suspensie Sport Auto - Upgrade-uri Profesionale | DROSU Engineering Valcea"
-        description="Servicii profesionale de upgrade suspensie sport pentru mașini de strada și curse în Râmnicu Vâlcea. Arcuri sport, amortizoare reglabile, stabilizatoare. Prețuri de la 2000 RON."
-        keywords="suspensie sport, arcuri sport, amortizoare reglabile, upgrade suspensie, handling auto, tuning suspensie valcea, modificări suspensie valcea"
+        title="Sport Suspension - Professional Upgrades | DROSU Engineering"
+        description="Professional sport suspension upgrades for street and race cars. Sport springs, adjustable dampers, anti-roll bars. Prices from 2000 RON."
+        keywords="sport suspension, sport springs, adjustable dampers, suspension upgrade, car handling, suspension tuning"
         url="https://www.drosuengineering.com/servicii/suspensie-sport"
         serviceSchema={{
-          name: "Suspensie Sport",
-          description: "Upgrade-uri complete ale sistemului de suspensie pentru handling superior și performanță optimă",
+          name: "Sport suspension",
+          description: "Complete suspension upgrades for better handling and performance",
           serviceType: "Auto Suspension Upgrade",
-          areaServed: "Râmnicu Vâlcea",
+          areaServed: "Country",
           provider: {
             name: "DROSU Engineering"
           }
         }}
         faqSchema={faqItems}
         breadcrumbs={[
-          { name: "Servicii", url: "/#services" },
-          { name: "Suspensie Sport", url: "/servicii/suspensie-sport" }
+          { name: "Services", url: "/#services" },
+          { name: "Sport suspension", url: "/servicii/suspensie-sport" }
         ]}
         isLocalBusiness={true}
       />
@@ -104,23 +104,22 @@ const SuspensieSport = () => {
       <div className="pt-24 pb-16">
         <div className="container mx-auto px-6 xl:max-w-[1320px] 2xl:max-w-[1500px]">
           <Breadcrumbs items={[
-            { name: "Servicii", url: "/#services" },
-            { name: "Suspensie Sport", url: "/servicii/suspensie-sport" }
+            { name: "Services", url: "/#services" },
+            { name: "Sport suspension", url: "/servicii/suspensie-sport" }
           ]} />
 
           <div className="max-w-4xl mx-auto">
-            {/* Hero Section */}
             <div className="text-center mb-16">
               <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-primary rounded-full mb-6">
                 <Car className="w-10 h-10 text-performance-red" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-chrome-white mb-6">
-                Suspensie Sport - 
-                <span className="text-performance-red"> Handling Maxim</span>
+                Sport suspension - 
+                <span className="text-performance-red"> maximum handling</span>
               </h1>
               <p className="text-xl text-steel-gray mb-8 max-w-3xl mx-auto">
-                Upgrade-uri complete ale sistemului de suspensie pentru handling superior, 
-                stabilitate crescută și performanță optimă pe strada și circuit.
+                Complete suspension upgrades for better handling, 
+                more stability and strong performance on the street and the track.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
@@ -130,7 +129,7 @@ const SuspensieSport = () => {
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
-                  Solicită Ofertă
+                  Request a quote
                 </Button>
                 <Button 
                   variant="outline" 
@@ -140,16 +139,15 @@ const SuspensieSport = () => {
                 >
                   <Link to="/#services">
                     <ArrowLeft className="mr-2 h-5 w-5" />
-                    Înapoi la Servicii
+                    Back to services
                   </Link>
                 </Button>
               </div>
             </div>
 
-            {/* Features Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Ce Include Serviciul
+                What the service includes
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {features.map((feature, index) => (
@@ -161,10 +159,9 @@ const SuspensieSport = () => {
               </div>
             </div>
 
-            {/* Benefits Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Beneficii
+                Benefits
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {benefits.map((benefit, index) => (
@@ -176,10 +173,9 @@ const SuspensieSport = () => {
               </div>
             </div>
 
-            {/* Process Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Procesul de Lucru
+                How we work
               </h2>
               <div className="space-y-6">
                 {processSteps.map((step) => (
@@ -196,10 +192,9 @@ const SuspensieSport = () => {
               </div>
             </div>
 
-            {/* FAQ Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Întrebări Frecvente
+                Frequently asked questions
               </h2>
               <div className="space-y-4">
                 {faqItems.map((faq, index) => (
@@ -211,13 +206,12 @@ const SuspensieSport = () => {
               </div>
             </div>
 
-            {/* CTA Section */}
             <div className="text-center p-8 bg-gradient-to-r from-performance-red/20 to-performance-orange/20 border border-performance-red rounded-lg">
               <h2 className="text-2xl font-bold text-chrome-white mb-4">
-                Gata să Îmbunătățești Suspensia Mașinii Tale?
+                Ready to upgrade your suspension?
               </h2>
               <p className="text-steel-gray mb-6">
-                Contactează-ne pentru o consultanță gratuită și ofertă personalizată.
+                Contact us for a quote matched to your car.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
@@ -227,7 +221,7 @@ const SuspensieSport = () => {
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
-                  Solicită Ofertă
+                  Request a quote
                 </Button>
                 <Button 
                   variant="outline" 
@@ -235,7 +229,7 @@ const SuspensieSport = () => {
                   className="border-chrome-white text-chrome-white hover:bg-chrome-white hover:text-background"
                   asChild
                 >
-                  <Link to="/#services">Vezi Toate Serviciile</Link>
+                  <Link to="/#services">See all services</Link>
                 </Button>
               </div>
             </div>

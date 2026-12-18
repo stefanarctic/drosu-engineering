@@ -2,63 +2,62 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AnnouncementBar from "@/components/AnnouncementBar";
 import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 const modificari = [
   {
-    title: "Kit Admisie Sport",
+    title: "Sport intake kit",
     description:
-      "Îmbunătățește fluxul de aer către motor, rezultând în răspuns mai rapid și putere sporită.",
-    benefits: ["Răspuns mai rapid", "Putere crescută", "Sunet sport"],
+      "Improves airflow to the engine, for faster response and more power.",
+    benefits: ["Faster response", "More power", "Sport sound"],
   },
   {
-    title: "Sistem Evacuare Sport",
+    title: "Sport exhaust",
     description:
-      "Reduce rezistența la evacuarea gazelor, îmbunătățind performanța și oferind sunet distinctiv.",
-    benefits: ["Performanță crescută", "Sunet sport", "Consum optimizat"],
+      "Reduces exhaust restriction, improving performance and giving a distinctive sound.",
+    benefits: ["More performance", "Sport sound", "Better efficiency"],
   },
   {
-    title: "Suspensie Sport",
+    title: "Sport suspension",
     description:
-      "Arcuri și amortizoare sport pentru handling superior și stabilitate la viteze înalte.",
-    benefits: ["Handling îmbunătățit", "Stabilitate crescută", "Confort optimizat"],
+      "Sport springs and dampers for better handling and high-speed stability.",
+    benefits: ["Better handling", "More stability", "Tuned comfort"],
   },
   {
-    title: "Intercooler Performant",
+    title: "Performance intercooler",
     description:
-      "Răcește aerul de admisie mai eficient, rezultând în putere și eficiență sporite.",
-    benefits: ["Putere crescută", "Eficiență îmbunătățită", "Fiabilitate"],
+      "Cools intake air more effectively, for more power and efficiency.",
+    benefits: ["More power", "Better efficiency", "Reliability"],
   },
   {
-    title: "Upgrade Turbo",
+    title: "Turbo upgrade",
     description:
-      "Turbocompresor mai mare sau optimizat pentru putere semnificativ crescută.",
-    benefits: ["Putere mult crescută", "Răspuns îmbunătățit", "Performanță superioară"],
+      "A larger or optimized turbocharger for a significant power increase.",
+    benefits: ["Much more power", "Better response", "Stronger performance"],
   },
 ];
 
 const faqItems = [
   {
-    question: "Ce modificări pot face la mașina mea?",
+    question: "What modifications can I make to my car?",
     answer:
-      "Poți face diverse modificări precum kit admisie sport, sisteme de evacuare, suspensie sport, intercooler performant, upgrade-uri turbo și multe altele. Fiecare modificare aduce beneficii specifice pentru performanță, handling sau sunet.",
+      "You can fit a sport intake kit, exhaust systems, sport suspension, a performance intercooler, turbo upgrades and more. Each modification brings specific gains in performance, handling or sound.",
   },
   {
-    question: "Modificările afectează consumul de combustibil?",
+    question: "Do modifications affect fuel consumption?",
     answer:
-      "Depinde de tipul modificărilor. Unele modificări pot îmbunătăți eficiența (precum kit admisie optimizat), în timp ce altele pot crește consumul (precum upgrade-uri turbo agresive). Consultanța noastră te ajută să alegi modificări echilibrate.",
+      "It depends on the modification. Some can improve efficiency, such as a well-matched intake, while others can increase consumption, such as aggressive turbo upgrades. We help you choose a balanced set of changes.",
   },
   {
-    question: "Cât costă modificările de performanță?",
+    question: "How much do performance modifications cost?",
     answer:
-      "Prețurile variază de la 450 RON pentru un kit admisie simplu până la mii de RON pentru modificări complexe. Oferim consultanță gratuită pentru a determina ce modificări sunt potrivite pentru bugetul tău.",
+      "Prices range from about 450 RON for a simple intake kit to several thousand RON for complex work. Tell us your budget and we will say which modifications make sense.",
   },
   {
-    question: "Modificările sunt legale în România?",
+    question: "Are the modifications legal in Romania?",
     answer:
-      "Majoritatea modificărilor sunt legale dacă respectă normele RAR și trec ITP-ul. Te ajutăm să alegi modificări conforme cu legislația română și să obții aprobările necesare.",
+      "Most modifications are legal if they meet RAR rules and pass the ITP inspection. We help you choose parts that comply with Romanian regulations and obtain the required approvals.",
   },
 ];
 
@@ -73,50 +72,48 @@ const CeModificariPotFace = () => {
   return (
     <div className="min-h-screen bg-demo-bg text-white">
       <SEO
-        title="Ce Modificări Poți Face la Mașina Ta - Ghid Complet 2024 | DROSU Engineering"
-        description="Ghid complet despre modificările de performanță pe care le poți face la mașina ta: kit admisie, evacuare sport, suspensie, intercooler și multe altele. Consultanță gratuită în Râmnicu Vâlcea."
-        keywords="ce modificări pot face la mașina mea, modificări performanță auto, ghid modificări mașină, ce piese pot pune la mașina mea, modificări legale mașină românia"
+        title="What Modifications Can I Make to My Car - Complete Guide 2024 | DROSU Engineering"
+        description="A complete guide to the performance modifications you can make to your car: intake kit, sport exhaust, suspension, intercooler and more."
+        keywords="what modifications can I make to my car, car performance modifications, car modification guide, performance parts, legal car modifications romania"
         url="https://www.drosuengineering.com/blog/ce-modificari-pot-face"
         type="article"
         publishedTime={publishedDate}
         modifiedTime={modifiedDate}
         author="DROSU Engineering"
-        section="Ghiduri Auto"
-        tags={["modificări performanță", "ghid auto", "tuning", "piese performanță"]}
+        section="Car guides"
+        tags={["performance modifications", "car guide", "tuning", "performance parts"]}
         faqSchema={faqItems}
         breadcrumbs={[
           { name: "Blog", url: "/#blog" },
-          { name: "Ce Modificări Pot Face", url: "/blog/ce-modificari-pot-face" },
+          { name: "What Modifications Can I Make", url: "/blog/ce-modificari-pot-face" },
         ]}
         isLocalBusiness={false}
       />
-      <AnnouncementBar />
       <Header />
 
       <main className="max-w-[800px] mx-auto px-5 md:px-10 pt-12 pb-20 md:pb-[110px]">
         <Breadcrumbs
           items={[
             { name: "Blog", url: "/#blog" },
-            { name: "Ce Modificări Pot Face", url: "/blog/ce-modificari-pot-face" },
+            { name: "What Modifications Can I Make", url: "/blog/ce-modificari-pot-face" },
           ]}
         />
 
         <article>
           <div className="font-mono text-[12px] tracking-[0.28em] text-demo-accent uppercase mb-4">
-            Ghid Auto
+            Car guide
           </div>
           <h1 className="font-display font-bold text-[36px] md:text-[48px] uppercase leading-[1.05] mb-5">
-            Ce Modificări Poți Face la Mașina Ta — Ghid Complet
+            What Modifications Can I Make to My Car — Complete Guide
           </h1>
           <p className="text-lg leading-relaxed text-demo-muted mb-6">
-            Descoperă cele mai populare modificări de performanță pe care le
-            poți face la mașina ta și cum te pot ajuta să obții rezultatele
-            dorite.
+            Discover the most popular performance modifications you can make
+            to your car, and how they help you get the results you want.
           </p>
           <div className="flex flex-wrap items-center gap-3 text-sm text-demo-dim font-mono tracking-wide mb-12">
             <span>
-              Publicat:{" "}
-              {new Date(publishedDate).toLocaleDateString("ro-RO")}
+              Published:{" "}
+              {new Date(publishedDate).toLocaleDateString("en-GB")}
             </span>
             <span className="text-white/20">·</span>
             <span>DROSU Engineering</span>
@@ -124,25 +121,23 @@ const CeModificariPotFace = () => {
 
           <div className="border-l-2 border-demo-accent bg-demo-surface p-6 mb-12">
             <p className="text-[17px] leading-relaxed text-demo-muted">
-              <span className="text-white font-semibold">Răspuns scurt:</span>{" "}
-              Poți face diverse modificări de performanță la mașina ta, inclusiv
-              kit admisie sport, sisteme de evacuare, suspensie sport,
-              intercooler performant și upgrade-uri turbo. Fiecare modificare
-              aduce beneficii specifice pentru performanță, handling sau sunet.
-              Recomandăm consultanță profesională pentru a alege modificările
-              potrivite pentru vehiculul tău.
+              <span className="text-white font-semibold">Short answer:</span>{" "}
+              You can make a range of performance modifications, including a
+              sport intake kit, exhaust systems, sport suspension, a
+              performance intercooler and turbo upgrades. Each one brings
+              specific gains in performance, handling or sound. Plan the
+              changes around your car and your goals.
             </p>
           </div>
 
           <p className="text-[17px] leading-relaxed text-demo-muted mb-12">
-            Dacă ești pasionat de performanță auto și vrei să îți îmbunătățești
-            mașina, există multe modificări pe care le poți face. În acest ghid
-            complet, explorăm cele mai populare modificări de performanță
-            disponibile pentru mașinile de strada și de curse.
+            If you care about performance and want to improve your car, there
+            are many modifications you can make. This guide covers the most
+            popular performance upgrades for street and race cars.
           </p>
 
           <h2 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-8">
-            Top 5 Modificări de Performanță
+            Top 5 performance modifications
           </h2>
 
           <div className="space-y-5 mb-14">
@@ -179,47 +174,46 @@ const CeModificariPotFace = () => {
           </div>
 
           <h2 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-6">
-            Cum Să Alegi Modificările Potrivite
+            How to choose the right modifications
           </h2>
           <p className="text-[17px] leading-relaxed text-demo-muted mb-5">
-            Alegerea modificărilor potrivite depinde de mai mulți factori:
+            The right modifications depend on a few factors:
           </p>
           <ul className="space-y-4 mb-14 text-[16px] leading-relaxed text-demo-muted">
             <li className="flex gap-3">
               <span className="text-demo-accent shrink-0">→</span>
               <span>
-                <span className="text-white font-medium">Obiectivul tău:</span>{" "}
-                Vrei mai multă putere, handling mai bun, sau sunet mai sport?
+                <span className="text-white font-medium">Your goal:</span>{" "}
+                Do you want more power, better handling, or a sportier sound?
               </span>
             </li>
             <li className="flex gap-3">
               <span className="text-demo-accent shrink-0">→</span>
               <span>
-                <span className="text-white font-medium">Bugetul disponibil:</span>{" "}
-                Modificările variază de la câteva sute la mii de RON.
+                <span className="text-white font-medium">Your budget:</span>{" "}
+                Modifications range from a few hundred to several thousand RON.
               </span>
             </li>
             <li className="flex gap-3">
               <span className="text-demo-accent shrink-0">→</span>
               <span>
-                <span className="text-white font-medium">Legalitatea:</span>{" "}
-                Asigură-te că modificările respectă normele RAR și trec ITP-ul.
+                <span className="text-white font-medium">Legality:</span>{" "}
+                Make sure the modifications meet RAR rules and pass the ITP.
               </span>
             </li>
           </ul>
 
           <h2 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-6">
-            De Ce Să Alegi DROSU Engineering
+            Why choose DROSU Engineering
           </h2>
           <p className="text-[17px] leading-relaxed text-demo-muted mb-14">
-            La DROSU Engineering din Râmnicu Vâlcea, oferim consultanță gratuită
-            pentru a te ajuta să alegi modificările potrivite pentru mașina ta.
-            Cu experiență în motorsport și atenție la detalii, transformăm fiecare
-            vehicul într-o mașină de performanță.
+            At DROSU Engineering in Râmnicu Vâlcea, we help you choose the
+            modifications that fit your car. With motorsport experience and
+            attention to detail, we turn each vehicle into a performance car.
           </p>
 
           <h2 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-8">
-            Întrebări Frecvente
+            Frequently asked questions
           </h2>
           <div className="space-y-4 mb-14">
             {faqItems.map((faq) => (
@@ -240,24 +234,24 @@ const CeModificariPotFace = () => {
           <div className="relative overflow-hidden border border-white/10 bg-demo-surface px-6 py-12 md:px-10 text-center">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80px] h-1 bg-demo-accent" />
             <h3 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-4">
-              Gata să îți Modifici Mașina?
+              Ready to modify your car?
             </h3>
             <p className="text-demo-muted max-w-[440px] mx-auto mb-8 leading-relaxed">
-              Contactează-ne pentru o consultanță gratuită și află ce
-              modificări sunt potrivite pentru vehiculul tău.
+              Contact us and we will tell you which modifications fit your
+              vehicle.
             </p>
             <div className="flex flex-col sm:flex-row gap-3.5 justify-center">
               <Link
                 to="/#contact"
                 className="btn-fill bg-white text-demo-bg font-semibold text-[15px] px-8 py-[15px]"
               >
-                Solicită Consultanță Gratuită
+                Contact us
               </Link>
               <Link
                 to="/#services"
                 className="btn-out border border-white/30 text-white font-semibold text-[15px] px-8 py-[15px]"
               >
-                Vezi Serviciile
+                See the services
               </Link>
             </div>
           </div>
@@ -268,13 +262,13 @@ const CeModificariPotFace = () => {
             to="/#blog"
             className="text-demo-muted hover:text-white transition-colors text-[15px]"
           >
-            ← Înapoi la Blog
+            ← Back to blog
           </Link>
           <Link
             to="/blog/top-5-modificari-performanta"
             className="text-demo-muted hover:text-white transition-colors text-[15px]"
           >
-            Top 5 Modificări →
+            Top 5 modifications →
           </Link>
         </div>
       </main>

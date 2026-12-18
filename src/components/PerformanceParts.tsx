@@ -7,10 +7,10 @@ import { Link } from "react-router-dom";
 const PerformanceParts = () => {
   const parts = [
     {
-      title: "Kituri Admisie",
-      description: "Flux de aer optimizat pentru răspuns mai rapid și putere sporită.",
+      title: "Intake kits",
+      description: "Optimized airflow for faster response and more power.",
       // features: ["Filtru sport", "Conducte aluminiu", "Conuri silicon"],
-      price: "de la 450 RON",
+      price: "from 450 RON",
       image: intake1,
       icon: <Zap className="w-6 h-6" />,
     },
@@ -28,14 +28,14 @@ const PerformanceParts = () => {
       <div className="container mx-auto px-6 xl:max-w-[1320px] 2xl:max-w-[1500px]">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-performance-red/20 text-performance-red rounded-full text-sm font-semibold mb-4">
-            Piese de Performanță
+            Performance parts
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-chrome-white mb-6">
-            Vânzare & Montaj
-            <span className="text-performance-red"> Piese Performanță</span>
+            Sales & installation
+            <span className="text-performance-red"> performance parts</span>
           </h2>
           <p className="text-xl text-steel-gray max-w-3xl mx-auto">
-            Comercializăm piese premium pentru mașini de strada și de curse, asigurând montaj profesionist în atelier. 
+            We supply premium parts for street and race cars, with professional installation in the workshop.
           </p>
         </div>
 
@@ -55,7 +55,7 @@ const PerformanceParts = () => {
                   <div className="w-full overflow-hidden rounded-lg aspect-[4/3]">
                     <img 
                       src={part.image} 
-                      alt={`${part.title} - Piese performanță auto pentru mașini de strada și curse în Râmnicu Vâlcea`} 
+                      alt={`${part.title} - performance parts for street and race cars`} 
                       className="w-full h-full object-cover scale-100 group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
                       width={480}
@@ -74,16 +74,16 @@ const PerformanceParts = () => {
                 </ul> */}
                 <div className="mt-auto flex items-center justify-between pt-4">
                   <span className="text-performance-orange font-bold text-lg">{part.price}</span>
-                  {part.title === "Kituri Admisie" ? (
+                  {part.title === "Intake kits" ? (
                     <Button variant="ghost" size="sm" className="text-performance-red hover:text-chrome-white group" asChild>
                       <Link to="/piese/kit-admisie">
-                        Vezi detaliile
+                        See details
                         <ArrowRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </Link>
                     </Button>
                   ) : (
                     <Button variant="ghost" size="sm" className="text-performance-red hover:text-chrome-white group" onClick={scrollToContact}>
-                      Cere ofertă
+                      Request a quote
                       <ArrowRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </Button>
                   )}
@@ -95,7 +95,7 @@ const PerformanceParts = () => {
 
         <div className="text-center mt-16 flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button variant="performance" size="xl" onClick={scrollToContact}>
-            Verifică disponibilitatea
+            Check availability
           </Button>
           <Button 
             variant="outline" 
@@ -104,7 +104,7 @@ const PerformanceParts = () => {
             asChild
           >
             <Link to="/piese">
-              Vezi Catalogul Complet
+              See the full catalog
               <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
           </Button>

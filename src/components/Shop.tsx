@@ -8,12 +8,12 @@ import {
 import { useCart } from "@/context/CartContext";
 
 const Shop = () => {
-  const [filter, setFilter] = useState<ProductFilter>("Toate");
+  const [filter, setFilter] = useState<ProductFilter>("All");
   const { openDetail, addItem } = useCart();
 
   const shown = useMemo(
     () =>
-      PRODUCTS.filter((p) => filter === "Toate" || p.cat === filter),
+      PRODUCTS.filter((p) => filter === "All" || p.cat === filter),
     [filter]
   );
 
@@ -23,14 +23,14 @@ const Shop = () => {
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
           <div>
             <div className="font-mono text-[12px] tracking-[0.28em] text-demo-accent uppercase mb-4">
-              Shop piese
+              Parts shop
             </div>
             <h2 className="font-display font-bold text-[36px] md:text-[52px] uppercase leading-[1.05]">
-              Hardware de performanță
+              Performance hardware
             </h2>
             <p className="max-w-[520px] mt-[18px] text-[17px] leading-relaxed text-demo-muted">
-              Piese selectate pe care le montăm și în care avem încredere.
-              Fiecare comandă include ghidaj de fitment de la echipa de build.
+              Selected parts we fit and trust. Every order includes fitment
+              guidance from the build team.
             </p>
           </div>
           <div className="flex gap-2.5 flex-wrap">
@@ -84,7 +84,7 @@ const Shop = () => {
                       addItem(p);
                     }}
                   >
-                    Adaugă în coș
+                    Add to cart
                   </button>
                 </div>
               </div>

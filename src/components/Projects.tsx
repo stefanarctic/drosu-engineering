@@ -38,19 +38,19 @@ const Projects = () => {
     >
       <div className="max-w-[1280px] mx-auto px-5 md:px-10 py-20 md:py-[110px]">
         <div className="font-mono text-[12px] tracking-[0.28em] text-demo-accent uppercase mb-4">
-          Portofoliu
+          Portfolio
         </div>
         <h2 className="font-display font-bold text-[36px] md:text-[52px] uppercase leading-[1.05]">
-          Proiecte
+          Projects
         </h2>
         <p className="max-w-[620px] mt-[22px] text-lg leading-relaxed text-demo-muted">
-          Mașinile pe care le-am modificat — de la build-uri de stradă la
-          mașini de concurs. Fiecare proiect nou intră în această listă.
+          Cars we have modified — from street builds to race cars. Every new
+          project is added to this list.
         </p>
 
         {PROJECTS.length === 0 ? (
           <p className="mt-14 text-demo-dim">
-            Niciun proiect adăugat încă.
+            No projects added yet.
           </p>
         ) : (
           <div className="mt-14 flex flex-col gap-6">
@@ -101,7 +101,7 @@ const Projects = () => {
                     onClick={() => show(project)}
                     className="mt-8 self-start font-semibold text-[14px] text-white"
                   >
-                    Vezi proiectul →
+                    View project →
                   </button>
                 </div>
               </article>
@@ -133,7 +133,7 @@ const Projects = () => {
                   <button
                     type="button"
                     className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/60 text-white"
-                    aria-label="Fotografia anterioară"
+                    aria-label="Previous photo"
                     onClick={() =>
                       setPhoto(
                         (index) =>
@@ -146,7 +146,7 @@ const Projects = () => {
                   <button
                     type="button"
                     className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/60 text-white"
-                    aria-label="Fotografia următoare"
+                    aria-label="Next photo"
                     onClick={() =>
                       setPhoto((index) => (index + 1) % open.images.length)
                     }
@@ -168,7 +168,7 @@ const Projects = () => {
                         ? "border-demo-accent"
                         : "border-white/15 opacity-70"
                     }`}
-                    aria-label={`Fotografia ${index + 1}`}
+                    aria-label={`Photo ${index + 1}`}
                   >
                     <img
                       src={image.src}
@@ -196,7 +196,7 @@ const Projects = () => {
                   type="button"
                   onClick={() => setOpenId(null)}
                   className="text-[#5A5A60] hover:text-white text-lg"
-                  aria-label="Închide proiectul"
+                  aria-label="Close project"
                 >
                   ✕
                 </button>

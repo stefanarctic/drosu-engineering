@@ -3,7 +3,7 @@ import fiestaFront from "@/assets/poze_concurs_musetesti/IMG_1000.jpg";
 import fiestaRear from "@/assets/poze_concurs_musetesti/IMG_1605.jpg";
 import fiestaStart from "@/assets/poze_concurs_musetesti/IMG_0811.jpg";
 
-export type ProjectCategory = "Stradă" | "Cursă";
+export type ProjectCategory = "Street" | "Race";
 
 export interface CarProject {
   id: string;
@@ -19,31 +19,31 @@ export const PROJECTS: CarProject[] = [
   {
     id: "ford-fiesta-concurs",
     name: "Ford Fiesta",
-    category: "Cursă",
+    category: "Race",
     summary:
-      "Mașina de concurs a atelierului, cu livrea DROSU Engineering, la urcarea de coastă de la Mușetești.",
+      "The workshop race car, in DROSU Engineering livery, at the Mușetești hillclimb.",
     work: [
-      "Bară față cu intercooler",
-      "Capotă cu priză de aer",
-      "Aripi evazate",
-      "Livrea de concurs",
+      "Front bumper with intercooler",
+      "Vented bonnet",
+      "Flared arches",
+      "Race livery",
     ],
     images: [
       {
         src: fiestaCourse,
-        alt: "Ford Fiesta albă DROSU Engineering pe traseul de la Mușetești",
+        alt: "White DROSU Engineering Ford Fiesta on the Mușetești course",
       },
       {
         src: fiestaFront,
-        alt: "Fața Ford Fiesta de concurs, cu bară față și capotă aerisită",
+        alt: "Front of the race Ford Fiesta, with the front bumper and vented bonnet",
       },
       {
         src: fiestaRear,
-        alt: "Spatele Ford Fiesta de concurs pe drum de munte",
+        alt: "Rear of the race Ford Fiesta on a mountain road",
       },
       {
         src: fiestaStart,
-        alt: "Ford Fiesta de concurs la startul urcării de coastă",
+        alt: "Race Ford Fiesta at the start of the hillclimb",
       },
     ],
   },

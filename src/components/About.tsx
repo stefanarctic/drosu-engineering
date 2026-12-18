@@ -9,25 +9,25 @@ const About = () => {
     {
       icon: <Award className="w-8 h-8" />,
       number: "500+",
-      label: "Proiecte Finalizate",
+      label: "Completed projects",
       color: "text-performance-red"
     },
     {
       icon: <Users className="w-8 h-8" />,
       number: "300+",
-      label: "Clienți Mulțumiți",
+      label: "Happy clients",
       color: "text-performance-orange"
     },
     {
       icon: <Clock className="w-8 h-8" />,
       number: "10+",
-      label: "Ani Experiență",
+      label: "Years of experience",
       color: "text-performance-blue"
     },
     {
       icon: <Star className="w-8 h-8" />,
       number: "98%",
-      label: "Satisfacție Clienți",
+      label: "Client satisfaction",
       color: "text-performance-red"
     }
   ];
@@ -39,16 +39,16 @@ const About = () => {
           {/* Content */}
           <div>
             <span className="inline-block px-4 py-2 bg-performance-red/20 text-performance-red rounded-full text-sm font-semibold mb-4">
-              Despre Noi
+              About us
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-chrome-white mb-6">
-              Atelier Performanță Auto
+              Performance workshop
               <span className="text-performance-red"> Râmnicu Vâlcea</span>
             </h2>
             <p className="text-xl text-steel-gray mb-8">
-              DROSU Engineering este un atelier specializat în modificări de performanță și tuning auto pentru mașini de strada și de curse în Râmnicu Vâlcea, Județul Vâlcea. 
-              Cu experiență în motorsport și atenție la detalii, oferim servicii profesionale de modificări hardware, 
-              transformând fiecare automobil într-o mașină de performanță. Specializați în tuning auto Valcea, modificări performanță și piese performanță.
+              DROSU Engineering is a workshop specializing in performance modifications and tuning for street and race cars in Râmnicu Vâlcea, Vâlcea County.
+              With motorsport experience and attention to detail, we carry out professional hardware modifications
+              and turn each car into a performance vehicle.
             </p>
             
             <div className="space-y-6 mb-8">
@@ -58,11 +58,11 @@ const About = () => {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-chrome-white mb-2">
-                    Experiență Specializată
+                    Specialist experience
                   </h4>
                   <p className="text-steel-gray">
-                    Echipa noastră de specialiști certificați lucrează cu tehnologia 
-                    cea mai avansată pentru rezultate garantate.
+                    Our team works with current equipment and methods
+                    to deliver consistent results.
                   </p>
                 </div>
               </div>
@@ -73,11 +73,11 @@ const About = () => {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-chrome-white mb-2">
-                    Abordare Personalizată
+                    Tailored approach
                   </h4>
                   <p className="text-steel-gray">
-                    Fiecare proiect este adaptat nevoilor specifice ale clientului 
-                    pentru rezultate optime.
+                    Each project is matched to the client's goals
+                    so the result fits the car.
                   </p>
                 </div>
               </div>
@@ -88,11 +88,11 @@ const About = () => {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-chrome-white mb-2">
-                    Suport Continuu
+                    Ongoing support
                   </h4>
                   <p className="text-steel-gray">
-                    Oferim suport tehnic și mentenanță pe termen lung pentru 
-                    toate modificările realizate.
+                    We provide technical support and long-term maintenance
+                    for the modifications we carry out.
                   </p>
                 </div>
               </div>
@@ -119,7 +119,7 @@ const About = () => {
             <div className="relative overflow-hidden rounded-lg">
               <img 
                 src={drosuWinImage} 
-                alt="DROSU Engineering - Echipa și rezultate în motorsport, atelier performanță auto Râmnicu Vâlcea" 
+                alt="DROSU Engineering - team and motorsport results, performance workshop in Râmnicu Vâlcea" 
                 className="w-5/6 h-[36rem] object-cover hover:scale-105 transition-transform duration-300 mx-auto md:mx-0"
                 style={{ boxShadow: 'rgba(0, 0, 0, 0.5) 0px 5px 15px' }}
                 loading="lazy"

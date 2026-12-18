@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { Button } from "@/components/ui/button";
-import { Gauge, Zap, CheckCircle, ArrowLeft, Wind } from "lucide-react";
+import { Zap, CheckCircle, ArrowLeft, Wind } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useEffect } from "react";
 
@@ -13,89 +13,89 @@ const OptimizareAerodinamica = () => {
   }, []);
 
   const features = [
-    "Splitter frontal pentru downforce crescut",
-    "Spoiler posterior pentru stabilitate",
-    "Diffuser pentru optimizare flux aer",
-    "Kit-uri complete aerodinamice",
-    "Testare în tunel de vânt (simulare)",
-    "Instalare și reglare profesională"
+    "Front splitter for more downforce",
+    "Rear spoiler for stability",
+    "Diffuser to manage airflow",
+    "Complete aerodynamic kits",
+    "Wind-tunnel simulation",
+    "Professional installation and setup"
   ];
 
   const benefits = [
-    "Stabilitate crescută la viteze înalte",
-    "Reducere consum combustibil",
-    "Downforce optimizat pentru performanță",
-    "Aspect sport distinctiv",
-    "Reducere zgomot aerodinamic",
-    "Performanță superioară pe circuit"
+    "More stability at high speed",
+    "Lower fuel consumption",
+    "Downforce tuned for performance",
+    "Distinctive sport look",
+    "Less aerodynamic noise",
+    "Stronger performance on track"
   ];
 
   const processSteps = [
     {
       step: 1,
-      title: "Analiză Aerodinamică",
-      description: "Evaluăm vehiculul tău și determinăm zonele de optimizare pentru performanță maximă."
+      title: "Aerodynamic review",
+      description: "We inspect your vehicle and identify where aero work will do the most."
     },
     {
       step: 2,
-      title: "Design și Selecție",
-      description: "Alegem componente aerodinamice de la producători de top, adaptate pentru vehiculul tău."
+      title: "Design and selection",
+      description: "We choose aerodynamic parts from established manufacturers, matched to your vehicle."
     },
     {
       step: 3,
-      title: "Instalare Precisă",
-      description: "Echipa noastră instalează componentele cu precizie pentru funcționalitate și estetică optimă."
+      title: "Precise installation",
+      description: "Our team installs the parts with precision for function and appearance."
     },
     {
       step: 4,
-      title: "Testare și Optimizare",
-      description: "Testăm vehiculul și ajustăm componentele pentru performanță aerodinamică maximă."
+      title: "Testing and setup",
+      description: "We test the vehicle and adjust the parts for the best aerodynamic result."
     }
   ];
 
   const faqItems = [
     {
-      question: "Ce componente aerodinamice pot instala?",
-      answer: "Poți instala splitter frontal, spoiler posterior, diffuser, side skirts și multe altele. Fiecare componentă este aleasă pentru a optimiza performanța vehiculului tău."
+      question: "Which aerodynamic parts can I fit?",
+      answer: "You can fit a front splitter, rear spoiler, diffuser, side skirts and more. Each part is chosen to improve how your vehicle performs."
     },
     {
-      question: "Componentele aerodinamice afectează consumul?",
-      answer: "Da, componentele aerodinamice optimizate pot reduce consumul de combustibil prin reducerea rezistenței la înaintare și optimizarea fluxului de aer."
+      question: "Do aerodynamic parts affect fuel consumption?",
+      answer: "Yes. Well-matched aerodynamic parts can reduce fuel consumption by cutting drag and managing airflow."
     },
     {
-      question: "Cât durează instalarea componentelor aerodinamice?",
-      answer: "Durata depinde de complexitatea instalării. O componentă simplă precum spoiler poate dura 2-4 ore, în timp ce un kit complet poate dura 1-2 zile."
+      question: "How long does aerodynamic installation take?",
+      answer: "It depends on the work. A simple part such as a spoiler can take 2-4 hours, while a complete kit can take 1-2 days."
     },
     {
-      question: "Componentele aerodinamice sunt legale în România?",
-      answer: "Majoritatea componentelor aerodinamice sunt legale dacă respectă normele RAR și nu depășesc dimensiunile permise. Te ajutăm să alegi componente conforme cu legislația."
+      question: "Are aerodynamic parts legal in Romania?",
+      answer: "Most aerodynamic parts are legal if they meet RAR rules and stay within the allowed dimensions. We help you choose parts that comply with the regulations."
     },
     {
-      question: "Pot folosi mașina zilnic cu componente aerodinamice?",
-      answer: "Absolut! Componentele aerodinamice moderne sunt proiectate pentru utilizare zilnică, oferind beneficii atât pe strada cât și pe circuit."
+      question: "Can I use the car every day with aerodynamic parts?",
+      answer: "Yes. Modern aerodynamic parts are designed for daily use, with benefits on the street and on track."
     }
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="Optimizare Aerodinamică Auto - Splitter, Spoiler, Diffuser | DROSU Engineering Valcea"
-        description="Servicii profesionale de optimizare aerodinamică pentru mașini de strada și curse în Râmnicu Vâlcea. Splitter, spoiler, diffuser și multe altele. Prețuri de la 1200 RON."
-        keywords="optimizare aerodinamica, splitter auto, spoiler auto, diffuser auto, componente aerodinamice, tuning aerodinamic valcea, modificări aerodinamice valcea"
+        title="Car Aerodynamic Optimization - Splitter, Spoiler, Diffuser | DROSU Engineering"
+        description="Professional aerodynamic optimization for street and race cars. Splitter, spoiler, diffuser and more. Prices from 1200 RON."
+        keywords="aerodynamic optimization, car splitter, car spoiler, car diffuser, aerodynamic parts, aero tuning"
         url="https://www.drosuengineering.com/servicii/optimizare-aerodinamica"
         serviceSchema={{
-          name: "Optimizare Aerodinamică",
-          description: "Optimizarea aerodinamică a vehiculului pentru stabilitate la viteze înalte și consum redus",
+          name: "Aerodynamic optimization",
+          description: "Vehicle aerodynamic work for high-speed stability and lower consumption",
           serviceType: "Auto Aerodynamic Optimization",
-          areaServed: "Râmnicu Vâlcea",
+          areaServed: "Country",
           provider: {
             name: "DROSU Engineering"
           }
         }}
         faqSchema={faqItems}
         breadcrumbs={[
-          { name: "Servicii", url: "/#services" },
-          { name: "Optimizare Aerodinamică", url: "/servicii/optimizare-aerodinamica" }
+          { name: "Services", url: "/#services" },
+          { name: "Aerodynamic optimization", url: "/servicii/optimizare-aerodinamica" }
         ]}
         isLocalBusiness={true}
       />
@@ -104,23 +104,22 @@ const OptimizareAerodinamica = () => {
       <div className="pt-24 pb-16">
         <div className="container mx-auto px-6 xl:max-w-[1320px] 2xl:max-w-[1500px]">
           <Breadcrumbs items={[
-            { name: "Servicii", url: "/#services" },
-            { name: "Optimizare Aerodinamică", url: "/servicii/optimizare-aerodinamica" }
+            { name: "Services", url: "/#services" },
+            { name: "Aerodynamic optimization", url: "/servicii/optimizare-aerodinamica" }
           ]} />
 
           <div className="max-w-4xl mx-auto">
-            {/* Hero Section */}
             <div className="text-center mb-16">
               <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-primary rounded-full mb-6">
                 <Wind className="w-10 h-10 text-performance-red" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-chrome-white mb-6">
-                Optimizare Aerodinamică - 
-                <span className="text-performance-red"> Performanță Maximă</span>
+                Aerodynamic optimization - 
+                <span className="text-performance-red"> maximum performance</span>
               </h1>
               <p className="text-xl text-steel-gray mb-8 max-w-3xl mx-auto">
-                Optimizarea aerodinamică a vehiculului pentru stabilitate la viteze înalte, 
-                consum redus și performanță superioară pe strada și circuit.
+                Aerodynamic work for high-speed stability, 
+                lower consumption and stronger performance on the street and the track.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
@@ -130,7 +129,7 @@ const OptimizareAerodinamica = () => {
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
-                  Solicită Ofertă
+                  Request a quote
                 </Button>
                 <Button 
                   variant="outline" 
@@ -140,16 +139,15 @@ const OptimizareAerodinamica = () => {
                 >
                   <Link to="/#services">
                     <ArrowLeft className="mr-2 h-5 w-5" />
-                    Înapoi la Servicii
+                    Back to services
                   </Link>
                 </Button>
               </div>
             </div>
 
-            {/* Features Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Ce Include Serviciul
+                What the service includes
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {features.map((feature, index) => (
@@ -161,10 +159,9 @@ const OptimizareAerodinamica = () => {
               </div>
             </div>
 
-            {/* Benefits Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Beneficii
+                Benefits
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {benefits.map((benefit, index) => (
@@ -176,10 +173,9 @@ const OptimizareAerodinamica = () => {
               </div>
             </div>
 
-            {/* Process Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Procesul de Lucru
+                How we work
               </h2>
               <div className="space-y-6">
                 {processSteps.map((step) => (
@@ -196,10 +192,9 @@ const OptimizareAerodinamica = () => {
               </div>
             </div>
 
-            {/* FAQ Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Întrebări Frecvente
+                Frequently asked questions
               </h2>
               <div className="space-y-4">
                 {faqItems.map((faq, index) => (
@@ -211,13 +206,12 @@ const OptimizareAerodinamica = () => {
               </div>
             </div>
 
-            {/* CTA Section */}
             <div className="text-center p-8 bg-gradient-to-r from-performance-red/20 to-performance-orange/20 border border-performance-red rounded-lg">
               <h2 className="text-2xl font-bold text-chrome-white mb-4">
-                Gata să Optimizezi Aerodinamica Mașinii Tale?
+                Ready to optimize your car's aerodynamics?
               </h2>
               <p className="text-steel-gray mb-6">
-                Contactează-ne pentru o consultanță gratuită și ofertă personalizată.
+                Contact us for a quote matched to your car.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
@@ -227,7 +221,7 @@ const OptimizareAerodinamica = () => {
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
-                  Solicită Ofertă
+                  Request a quote
                 </Button>
                 <Button 
                   variant="outline" 
@@ -235,7 +229,7 @@ const OptimizareAerodinamica = () => {
                   className="border-chrome-white text-chrome-white hover:bg-chrome-white hover:text-background"
                   asChild
                 >
-                  <Link to="/#services">Vezi Toate Serviciile</Link>
+                  <Link to="/#services">See all services</Link>
                 </Button>
               </div>
             </div>

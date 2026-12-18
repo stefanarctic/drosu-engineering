@@ -2,125 +2,124 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AnnouncementBar from "@/components/AnnouncementBar";
 import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 const modifications = [
   {
     rank: 1,
-    title: "Kit Admisie Sport",
+    title: "Sport intake kit",
     description:
-      "Unul dintre cele mai eficiente upgrade-uri pentru creșterea puterii motorului.",
+      "One of the most effective upgrades for increasing engine power.",
     benefits: [
-      "Creștere putere cu 10-15%",
-      "Răspuns mai rapid la accelerație",
-      "Sunet sport distinctiv",
-      "Instalare relativ simplă",
+      "10-15% more power",
+      "Faster throttle response",
+      "Distinctive sport sound",
+      "Relatively simple install",
     ],
-    price: "de la 450 RON",
+    price: "from 450 RON",
     link: "/piese/kit-admisie",
   },
   {
     rank: 2,
-    title: "Sistem Evacuare Sport",
+    title: "Sport exhaust",
     description:
-      "Optimizează fluxul de gaze de evacuare pentru performanță și sunet superioare.",
+      "Optimizes exhaust flow for better performance and sound.",
     benefits: [
-      "Creștere putere cu 8-12%",
-      "Reducere greutate",
-      "Sunet sport autentic",
-      "Durabilitate crescută",
+      "8-12% more power",
+      "Weight reduction",
+      "Authentic sport sound",
+      "Greater durability",
     ],
-    price: "de la 800 RON",
+    price: "from 800 RON",
   },
   {
     rank: 3,
-    title: "Upgrade Suspensie Sport",
+    title: "Sport suspension upgrade",
     description:
-      "Îmbunătățește handling-ul și stabilitatea pentru performanță superioară în viraje.",
+      "Improves handling and stability for stronger performance in corners.",
     benefits: [
-      "Handling îmbunătățit cu 30-40%",
-      "Stabilitate crescută",
-      "Reducere ruliu corp",
-      "Confort optimizat",
+      "30-40% better handling",
+      "More stability",
+      "Less body roll",
+      "Tuned comfort",
     ],
-    price: "de la 2000 RON",
+    price: "from 2000 RON",
     link: "/servicii/suspensie-sport",
   },
   {
     rank: 4,
-    title: "Intercooler Performant",
+    title: "Performance intercooler",
     description:
-      "Răcește aerul de admisie pentru densitate mai mare și putere crescută.",
+      "Cools intake air for higher density and more power.",
     benefits: [
-      "Creștere putere cu 15-20%",
-      "Stabilitate termică",
-      "Fiabilitate crescută",
-      "Performanță consistentă",
+      "15-20% more power",
+      "Thermal stability",
+      "Greater reliability",
+      "Consistent performance",
     ],
-    price: "de la 1200 RON",
+    price: "from 1200 RON",
   },
   {
     rank: 5,
-    title: "Optimizare Aerodinamică",
+    title: "Aerodynamic optimization",
     description:
-      "Componente aerodinamice pentru stabilitate și eficiență la viteze înalte.",
+      "Aero parts for stability and efficiency at high speed.",
     benefits: [
-      "Stabilitate crescută",
-      "Reducere consum cu 5-8%",
-      "Downforce optimizat",
-      "Aspect sport distinctiv",
+      "More stability",
+      "5-8% lower consumption",
+      "Optimized downforce",
+      "Distinctive sport look",
     ],
-    price: "de la 1200 RON",
+    price: "from 1200 RON",
     link: "/servicii/optimizare-aerodinamica",
   },
 ];
 
 const faqItems = [
   {
-    question: "Care este cea mai eficientă modificare pentru începători?",
+    question: "What is the most effective modification for beginners?",
     answer:
-      "Kit-ul de admisie sport este ideal pentru începători - oferă creșteri semnificative de putere, instalare relativ simplă și preț accesibil. Este o modificare perfectă pentru a începe călătoria ta în lumea tuning-ului.",
+      "A sport intake kit is ideal for beginners — it offers a clear power gain, a relatively simple install and an accessible price. It is a strong first step into tuning.",
   },
   {
-    question: "Pot combina mai multe modificări pentru rezultate mai bune?",
+    question: "Can I combine several modifications for better results?",
     answer:
-      "Absolut! Modificările se completează reciproc. De exemplu, un kit admisie combinat cu sistem evacuare și intercooler poate oferi creșteri de până la 40-50% putere. Recomandăm o consultanță pentru a planifica upgrade-urile optimale.",
+      "Yes. The modifications complement each other. An intake kit combined with an exhaust and an intercooler can add up to 40-50% power. Plan the upgrades so the parts work together.",
   },
   {
-    question: "Modificările afectează garanția mașinii?",
+    question: "Do modifications affect the car warranty?",
     answer:
-      "Da, majoritatea modificărilor pot afecta garanția de fabrică. Totuși, oferim garanție pentru piesele și serviciile noastre. Recomandăm să discuți cu dealer-ul înainte de modificări și să păstrezi piesele originale.",
+      "Yes, most modifications can affect the factory warranty. We warranty our parts and services. Talk to the dealer before modifying the car, and keep the original parts.",
   },
   {
-    question: "Cât costă în total toate cele 5 modificări?",
+    question: "How much do all 5 modifications cost in total?",
     answer:
-      "Costul total depinde de marca și modelul mașinii tale, dar pentru majoritatea vehiculelor, cele 5 modificări principale costă între 5.000-8.000 RON. Oferim pachete complete cu reduceri pentru multiple modificări.",
+      "The total depends on the make and model, but for most cars the five main modifications cost between 5,000 and 8,000 RON. Complete packages are available for multiple modifications.",
   },
   {
-    question: "Care modificare oferă cel mai bun raport preț/performanță?",
+    question: "Which modification offers the best price-to-performance ratio?",
     answer:
-      "Kit-ul de admisie sport oferă cel mai bun raport preț/performanță - pentru aproximativ 450-800 RON obții creșteri de 10-15% putere. Este o investiție excelentă pentru început.",
+      "A sport intake kit offers the best price-to-performance ratio — for about 450-800 RON you get a 10-15% power gain. It is an excellent starting investment.",
   },
 ];
 
 const tips = [
   {
-    title: "Planifică modificările",
-    text: "Începe cu modificări simple (kit admisie) și continuă cu upgrade-uri mai complexe.",
+    title: "Plan the modifications",
+    text: "Start with simple changes, such as an intake kit, then move on to more complex upgrades.",
   },
   {
-    title: "Consultanță profesională",
-    text: "Discută cu specialiștii noștri pentru a planifica modificările perfecte pentru mașina ta.",
+    title: "Get a proper plan",
+    text: "Talk through the platform and the goals so the modifications fit the car.",
   },
   {
-    title: "Păstrează piesele originale",
-    text: "Păstrează piesele originale pentru a putea reveni la configurația de fabrică dacă este necesar.",
+    title: "Keep the original parts",
+    text: "Keep the original parts so you can return to the factory setup if needed.",
   },
   {
-    title: "Mentenanță regulată",
-    text: "După modificări, asigură-te că efectuezi mentenanță regulată pentru performanță optimă.",
+    title: "Regular maintenance",
+    text: "After the modifications, keep up regular maintenance so performance stays consistent.",
   },
 ];
 
@@ -132,29 +131,28 @@ const Top5ModificariPerformanta = () => {
   return (
     <div className="min-h-screen bg-demo-bg text-white">
       <SEO
-        title="Top 5 Modificări Performanță Auto - Ghid Complet | DROSU Engineering Valcea"
-        description="Descoperă cele mai eficiente 5 modificări de performanță pentru mașina ta. Kit admisie, evacuare sport, suspensie, intercooler și optimizare aerodinamică. Ghid complet cu prețuri și beneficii."
-        keywords="top modificări performanță, modificări auto eficiente, kit admisie, evacuare sport, suspensie sport, intercooler, optimizare aerodinamică, tuning auto valcea"
+        title="Top 5 Car Performance Modifications - Complete Guide | DROSU Engineering"
+        description="The five most effective performance modifications for your car. Intake kit, sport exhaust, suspension, intercooler and aerodynamic optimization. A complete guide with prices and benefits."
+        keywords="top performance modifications, effective car modifications, intake kit, sport exhaust, sport suspension, intercooler, aerodynamic optimization, car tuning"
         url="https://www.drosuengineering.com/blog/top-5-modificari-performanta"
         publishedTime="2025-01-15T10:00:00+02:00"
         modifiedTime="2025-01-15T10:00:00+02:00"
         section="Blog"
         tags={[
-          "modificări performanță",
-          "tuning auto",
-          "upgrade-uri auto",
-          "ghiduri auto",
+          "performance modifications",
+          "car tuning",
+          "car upgrades",
+          "car guides",
         ]}
         faqSchema={faqItems}
         breadcrumbs={[
           { name: "Blog", url: "/#blog" },
           {
-            name: "Top 5 Modificări Performanță",
+            name: "Top 5 performance modifications",
             url: "/blog/top-5-modificari-performanta",
           },
         ]}
       />
-      <AnnouncementBar />
       <Header />
 
       <main className="max-w-[800px] mx-auto px-5 md:px-10 pt-12 pb-20 md:pb-[110px]">
@@ -162,7 +160,7 @@ const Top5ModificariPerformanta = () => {
           items={[
             { name: "Blog", url: "/#blog" },
             {
-              name: "Top 5 Modificări Performanță",
+              name: "Top 5 performance modifications",
               url: "/blog/top-5-modificari-performanta",
             },
           ]}
@@ -170,53 +168,51 @@ const Top5ModificariPerformanta = () => {
 
         <article>
           <div className="font-mono text-[12px] tracking-[0.28em] text-demo-accent uppercase mb-4">
-            Ghid Performanță
+            Performance guide
           </div>
           <h1 className="font-display font-bold text-[36px] md:text-[48px] uppercase leading-[1.05] mb-5">
-            Top 5 Modificări Performanță — Ghid Complet
+            Top 5 performance modifications — complete guide
           </h1>
           <p className="text-lg leading-relaxed text-demo-muted mb-6">
-            Descoperă cele mai eficiente modificări de performanță pentru
-            mașina ta. De la kit admisie la optimizare aerodinamică, găsește
-            modificările perfecte pentru nevoile tale.
+            The most effective performance modifications for your car. From an
+            intake kit to aerodynamic optimization, find the changes that match
+            what you need.
           </p>
           <div className="flex flex-wrap items-center gap-3 text-sm text-demo-dim font-mono tracking-wide mb-12">
-            <span>Publicat: 15 ianuarie 2025</span>
+            <span>Published: 15 January 2025</span>
             <span className="text-white/20">·</span>
             <span>DROSU Engineering</span>
           </div>
 
           <div className="border-l-2 border-demo-accent bg-demo-surface p-6 mb-12">
             <h2 className="font-display font-semibold text-[20px] uppercase mb-3">
-              Care sunt cele mai eficiente modificări?
+              Which modifications are the most effective?
             </h2>
             <p className="text-[17px] leading-relaxed text-demo-muted">
-              Cele mai eficiente modificări de performanță sunt:{" "}
-              <span className="text-white">Kit Admisie Sport</span> (creștere
-              10-15% putere),{" "}
-              <span className="text-white">Sistem Evacuare Sport</span>{" "}
-              (creștere 8-12% putere),{" "}
-              <span className="text-white">Upgrade Suspensie Sport</span>{" "}
-              (handling îmbunătățit 30-40%),{" "}
-              <span className="text-white">Intercooler Performant</span>{" "}
-              (creștere 15-20% putere) și{" "}
-              <span className="text-white">Optimizare Aerodinamică</span>{" "}
-              (stabilitate și eficiență crescută).
+              The most effective performance modifications are:{" "}
+              <span className="text-white">Sport intake kit</span> (10-15% more
+              power),{" "}
+              <span className="text-white">Sport exhaust</span>{" "}
+              (8-12% more power),{" "}
+              <span className="text-white">Sport suspension upgrade</span>{" "}
+              (30-40% better handling),{" "}
+              <span className="text-white">Performance intercooler</span>{" "}
+              (15-20% more power) and{" "}
+              <span className="text-white">Aerodynamic optimization</span>{" "}
+              (more stability and efficiency).
             </p>
           </div>
 
           <p className="text-[17px] leading-relaxed text-demo-muted mb-5">
-            Dacă ești pasionat de performanță auto și vrei să îmbunătățești
-            mașina ta, ai ajuns în locul potrivit. În acest ghid complet, îți
-            prezentăm{" "}
-            <span className="text-white">top 5 modificări de performanță</span>{" "}
-            care oferă cel mai bun raport preț/performanță și rezultate
-            semnificative.
+            If you care about performance and want to improve your car, this
+            guide covers the{" "}
+            <span className="text-white">top 5 performance modifications</span>{" "}
+            that offer the best price-to-performance ratio and clear results.
           </p>
           <p className="text-[17px] leading-relaxed text-demo-muted mb-14">
-            Fie că conduci o mașină de strada sau de curse, aceste modificări te
-            vor ajuta să obții performanță superioară, handling îmbunătățit și
-            o experiență de condus mult mai plăcută.
+            Whether you drive a street car or a race car, these modifications
+            help you get stronger performance, better handling and a more
+            engaging drive.
           </p>
 
           <div className="space-y-5 mb-14">
@@ -238,7 +234,7 @@ const Top5ModificariPerformanta = () => {
                     </p>
                     <div className="mb-5">
                       <div className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase mb-3">
-                        Beneficii
+                        Benefits
                       </div>
                       <ul className="space-y-2">
                         {mod.benefits.map((benefit) => (
@@ -261,7 +257,7 @@ const Top5ModificariPerformanta = () => {
                           to={mod.link}
                           className="text-[14px] font-semibold text-white hover:text-demo-accent transition-colors"
                         >
-                          Vezi detalii →
+                          See details →
                         </Link>
                       )}
                     </div>
@@ -272,7 +268,7 @@ const Top5ModificariPerformanta = () => {
           </div>
 
           <h2 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-8">
-            Sfaturi pentru Modificări Optime
+            Tips for the right modifications
           </h2>
           <div className="space-y-4 mb-14">
             {tips.map((tip) => (
@@ -291,7 +287,7 @@ const Top5ModificariPerformanta = () => {
           </div>
 
           <h2 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-8">
-            Întrebări Frecvente
+            Frequently asked questions
           </h2>
           <div className="space-y-4 mb-14">
             {faqItems.map((faq) => (
@@ -312,24 +308,23 @@ const Top5ModificariPerformanta = () => {
           <div className="relative overflow-hidden border border-white/10 bg-demo-surface px-6 py-12 md:px-10 text-center">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80px] h-1 bg-demo-accent" />
             <h3 className="font-display font-bold text-[28px] md:text-[34px] uppercase leading-none mb-4">
-              Gata să Îmbunătățești Performanța?
+              Ready to improve performance?
             </h3>
             <p className="text-demo-muted max-w-[440px] mx-auto mb-8 leading-relaxed">
-              Contactează-ne pentru o consultanță gratuită și ofertă
-              personalizată pentru modificările potrivite.
+              Contact us for a quote on the modifications that fit your car.
             </p>
             <div className="flex flex-col sm:flex-row gap-3.5 justify-center">
               <Link
                 to="/#contact"
                 className="btn-fill bg-white text-demo-bg font-semibold text-[15px] px-8 py-[15px]"
               >
-                Solicită Consultanță Gratuită
+                Contact us
               </Link>
               <Link
                 to="/#blog"
                 className="btn-out border border-white/30 text-white font-semibold text-[15px] px-8 py-[15px]"
               >
-                Înapoi la Blog
+                Back to blog
               </Link>
             </div>
           </div>
@@ -340,13 +335,13 @@ const Top5ModificariPerformanta = () => {
             to="/#blog"
             className="text-demo-muted hover:text-white transition-colors text-[15px]"
           >
-            ← Înapoi la Blog
+            ← Back to blog
           </Link>
           <Link
             to="/blog/ce-modificari-pot-face"
             className="text-demo-muted hover:text-white transition-colors text-[15px]"
           >
-            Ce Modificări Pot Face →
+            What modifications can I make →
           </Link>
         </div>
       </main>

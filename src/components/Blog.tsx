@@ -3,19 +3,19 @@ import { Link } from "react-router-dom";
 const blogPosts = [
   {
     num: "01",
-    title: "Top 5 Modificări Performanță",
+    title: "Top 5 performance modifications",
     description:
-      "Cele mai eficiente upgrade-uri pentru mașina ta — de la kit admisie la optimizare aerodinamică, cu prețuri și beneficii.",
+      "The most effective upgrades for your car — from an intake kit to aero, with prices and benefits.",
     link: "/blog/top-5-modificari-performanta",
-    date: "15 ian 2025",
+    date: "15 Jan 2025",
   },
   {
     num: "02",
-    title: "Ce Modificări Pot Face la Mașina Mea?",
+    title: "What modifications can I make?",
     description:
-      "Ghid complet despre modificările de performanță pentru stradă și curse — ce merită, ce e legal și cum alegi.",
+      "A complete guide to street and race performance modifications — what is worth it, what is legal, and how to choose.",
     link: "/blog/ce-modificari-pot-face",
-    date: "15 ian 2024",
+    date: "15 Jan 2024",
   },
 ];
 
@@ -26,14 +26,14 @@ const Blog = () => {
       className="max-w-[1280px] mx-auto px-5 md:px-10 py-20 md:py-[110px]"
     >
       <div className="font-mono text-[12px] tracking-[0.28em] text-demo-accent uppercase mb-4">
-        Blog & Ghiduri
+        Blog & guides
       </div>
       <h2 className="font-display font-bold text-[36px] md:text-[52px] uppercase leading-[1.05] max-w-[640px]">
-        Ghiduri tuning auto
+        Car tuning guides
       </h2>
       <p className="max-w-[620px] mt-[22px] text-lg leading-relaxed text-demo-muted">
-        Informații clare despre modificări de performanță — ce merită, în ce
-        ordine și ce se potrivește mașinii tale.
+        Clear information on performance modifications — what is worth it, in
+        what order, and what fits your car.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-14">
@@ -58,7 +58,7 @@ const Blog = () => {
               {post.description}
             </p>
             <span className="mt-8 inline-flex items-center gap-2 font-semibold text-[14px] text-white">
-              Citește articolul
+              Read the article
               <span className="transition-transform duration-200 group-hover:translate-x-1">
                 →
               </span>

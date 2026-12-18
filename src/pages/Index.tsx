@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
-import AnnouncementBar from "@/components/AnnouncementBar";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Capabilities from "@/components/Capabilities";
@@ -33,22 +32,21 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-demo-bg text-white">
       <SEO
-        title="DROSU Engineering - Atelier Performanță Auto Râmnicu Vâlcea | Modificări Hardware Mașini Strada & Curse"
-        description="Specialiști în modificări hardware pentru mașini de strada și de curse în Râmnicu Vâlcea, Județul Vâlcea. Cu 3 ani de experiență în motorsport, oferim servicii de calitate superioară. Consultanță gratuită."
-        keywords="modificări performanță mașini strada, modificări performanță mașini curse, tuning auto hardware, atelier performanță râmnicu vâlcea, drosu engineering valcea"
+        title="DROSU Engineering - Performance Workshop | Street and Race Hardware"
+        description="Hardware modifications for street and race cars. Three years in motorsport, dyno-verified builds, and custom race projects."
+        keywords="performance car modifications, street car tuning, race car builds, ecu remap, drosu engineering"
         image="https://www.drosuengineering.com/src/assets/workshop-interior.jpg"
         url="https://www.drosuengineering.com"
         tags={[
-          "performanță auto",
+          "car performance",
           "tuning",
-          "tuning hardware",
-          "mașini strada",
-          "mașini curse",
-          "modificări auto",
+          "hardware tuning",
+          "street cars",
+          "race cars",
+          "car modifications",
         ]}
         isLocalBusiness={true}
       />
-      <AnnouncementBar />
       <Header />
       <Hero />
       <Capabilities />

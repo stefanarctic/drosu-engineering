@@ -66,14 +66,14 @@ const ComingSoon = () => {
       >
         {/* Badge */}
         <span className="inline-block mb-6 px-4 py-1.5 text-sm font-medium tracking-wider uppercase rounded-full bg-performance-red/10 text-performance-red border border-performance-red/20">
-          În Dezvoltare
+          In development
         </span>
 
         {/* Heading */}
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-chrome-white mb-6 leading-tight">
-          În{" "}
+          Coming{" "}
           <span className="bg-gradient-to-r from-[hsl(var(--performance-red))] to-[hsl(var(--performance-orange))] bg-clip-text text-transparent">
-            Curând
+            soon
           </span>
         </h2>
 
@@ -82,8 +82,8 @@ const ComingSoon = () => {
 
         {/* Description */}
         <p className="text-lg md:text-xl text-steel-gray leading-relaxed max-w-lg mx-auto mb-10">
-          Lucrăm intens la conținut nou. Revino în curând pentru actualizări de
-          la DROSU Engineering.
+          We are working on new content. Come back soon for updates from
+          DROSU Engineering.
         </p>
 
         {/* CTA buttons */}
@@ -98,7 +98,7 @@ const ComingSoon = () => {
                 ?.scrollIntoView({ behavior: "smooth" });
             }}
           >
-            Contactează-ne
+            Contact us
           </Button>
           <Button
             variant="outline"

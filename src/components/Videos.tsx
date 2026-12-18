@@ -11,11 +11,11 @@ const Videos = () => {
           YouTube
         </div>
         <h2 className="font-display font-bold text-[40px] md:text-[52px] uppercase leading-none">
-          De pe canal
+          From the channel
         </h2>
         <p className="mt-[22px] max-w-[420px] text-[17px] leading-[1.6] text-demo-muted">
-          Urmărește build-urile noastre — montaje în atelier, sesiuni pe dyno și
-          conținut de circuit de la Drosu Engineering.
+          Watch our builds — workshop installs, dyno sessions and track content
+          from Drosu Engineering.
         </p>
         <a
           href={YT_URL}
@@ -26,7 +26,7 @@ const Videos = () => {
           <span className="bg-demo-accent w-6 h-[18px] rounded-[4px] inline-flex items-center justify-center text-white text-[10px]">
             ▶
           </span>
-          Abonează-te pe YouTube
+          Subscribe on YouTube
         </a>
       </div>
 
@@ -40,10 +40,10 @@ const Videos = () => {
           <span className="text-white text-2xl ml-0.5">▶</span>
         </div>
         <div className="font-display font-semibold text-[22px] uppercase text-center px-4">
-          Vizitează canalul nostru YouTube
+          Visit our YouTube channel
         </div>
         <div className="font-mono text-[12px] tracking-[0.12em] text-demo-dim uppercase">
-          Build-uri · montaje · circuit
+          Builds · installs · track
         </div>
       </a>
     </section>

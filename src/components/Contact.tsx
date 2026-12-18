@@ -54,20 +54,20 @@ const Contact = () => {
             Contact
           </div>
           <h2 className="font-display font-bold text-[40px] md:text-[52px] uppercase leading-none">
-            Începe build-ul
+            Start the build
           </h2>
           <p className="mt-5 max-w-[400px] text-[17px] leading-[1.6] text-demo-muted">
-            Trimite platforma și obiectivele — sau finalizează coșul de piese
-            aici. Răspundem cu un plan de baseline și o consultație gratuită,
-            de obicei în maxim o zi lucrătoare.
+            Send the platform and the goals — or check out your parts cart
+            here. We reply with a baseline plan, usually within one working
+            day.
           </p>
           <div className="mt-11 flex flex-col gap-[26px]">
             <div>
               <div className="font-mono text-[11px] tracking-[0.18em] text-[#5A5A60] uppercase mb-[7px]">
-                Program
+                Hours
               </div>
               <div className="text-[17px] text-[#D6D6D8]">
-                Lun–Vin · 08:00–18:00
+                Mon–Fri · 08:00–18:00
               </div>
             </div>
           </div>
@@ -81,10 +81,10 @@ const Contact = () => {
                 ✓
               </div>
               <div className="font-display font-semibold text-[28px] uppercase">
-                Mesaj trimis
+                Message sent
               </div>
               <p className="text-[15px] text-demo-muted max-w-[300px]">
-                Mulțumim — am primit detaliile și revenim în curând.
+                Thanks — we have the details and will be in touch soon.
               </p>
             </div>
           ) : (
@@ -92,12 +92,12 @@ const Contact = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-[22px]">
                 <div>
                   <label className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase block mb-[9px]">
-                    Nume
+                    Name
                   </label>
                   <input
                     required
                     type="text"
-                    placeholder="Numele tău"
+                    placeholder="Your name"
                     className={fieldClass}
                     value={form.name}
                     onChange={(e) =>
@@ -112,7 +112,7 @@ const Contact = () => {
                   <input
                     required
                     type="email"
-                    placeholder="tu@email.com"
+                    placeholder="you@email.com"
                     className={fieldClass}
                     value={form.email}
                     onChange={(e) =>
@@ -124,7 +124,7 @@ const Contact = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-[22px]">
                 <div>
                   <label className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase block mb-[9px]">
-                    Telefon
+                    Phone
                   </label>
                   <input
                     type="tel"
@@ -138,11 +138,11 @@ const Contact = () => {
                 </div>
                 <div>
                   <label className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase block mb-[9px]">
-                    Vehicul / Platformă
+                    Vehicle / platform
                   </label>
                   <input
                     type="text"
-                    placeholder="ex. BMW E46 M3"
+                    placeholder="e.g. BMW E46 M3"
                     className={fieldClass}
                     value={form.vehicle}
                     onChange={(e) =>
@@ -153,11 +153,11 @@ const Contact = () => {
               </div>
               <div>
                 <label className="font-mono text-[11px] tracking-[0.14em] text-demo-dim uppercase block mb-[9px]">
-                  Obiective / comandă
+                  Goals / order
                 </label>
                 <textarea
                   rows={5}
-                  placeholder="Țintă de putere, stradă sau circuit, termen, buget… sau adaugă piese în coș și apasă Finalizează ca să le aduci aici."
+                  placeholder="Power target, street or track, timeline, budget… or add parts to the cart and press Checkout to bring them here."
                   className={`${fieldClass} resize-y`}
                   value={goals}
                   onChange={(e) => setGoals(e.target.value)}
@@ -167,7 +167,7 @@ const Contact = () => {
                 type="submit"
                 className="btn-fill self-start bg-demo-accent text-white font-semibold text-[15px] px-8 py-[15px] border-0 cursor-pointer"
               >
-                Trimite mesajul
+                Send message
               </button>
             </form>
           )}

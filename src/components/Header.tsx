@@ -5,10 +5,10 @@ import { useCart } from "@/context/CartContext";
 import logo from "@/assets/drosu-wordmark.png";
 
 const navItems = [
-  { name: "Acasă", href: "#home" },
-  { name: "Despre", href: "#capabilities" },
-  { name: "Servicii", href: "#services" },
-  { name: "Proiecte", href: "#proiecte" },
+  { name: "Home", href: "#home" },
+  { name: "About", href: "#capabilities" },
+  { name: "Services", href: "#services" },
+  { name: "Projects", href: "#proiecte" },
   { name: "Shop", href: "#shop" },
   { name: "Video", href: "#videos" },
   { name: "Blog", href: "#blog" },
@@ -111,7 +111,7 @@ const Header = () => {
             onClick={openCart}
             className="nav-link text-demo-muted flex items-center gap-[7px] cursor-pointer"
           >
-            Coș
+            Cart
             <span className="min-w-[22px] h-[22px] px-1.5 rounded-full bg-demo-accent text-white text-[11px] font-semibold flex items-center justify-center">
               {cartCount}
             </span>
@@ -134,7 +134,7 @@ const Header = () => {
             onClick={openCart}
             className="text-demo-muted text-sm flex items-center gap-1.5"
           >
-            Coș
+            Cart
             <span className="min-w-[20px] h-[20px] px-1 rounded-full bg-demo-accent text-white text-[10px] font-semibold flex items-center justify-center">
               {cartCount}
             </span>
@@ -143,7 +143,7 @@ const Header = () => {
             type="button"
             className="text-white"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            aria-label={isMenuOpen ? "Închide meniul" : "Deschide meniul"}
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
           >
             {isMenuOpen ? <X size={26} /> : <Menu size={26} />}
           </button>

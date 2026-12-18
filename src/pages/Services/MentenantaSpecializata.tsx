@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { Button } from "@/components/ui/button";
-import { Settings2, Zap, CheckCircle, ArrowLeft, Wrench } from "lucide-react";
+import { Settings2, Zap, CheckCircle, ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useEffect } from "react";
 
@@ -13,89 +13,89 @@ const MentenantaSpecializata = () => {
   }, []);
 
   const features = [
-    "Diagnostic avansat pentru vehicule modificate",
-    "Verificări periodice complete",
-    "Înlocuire piese de performanță",
-    "Reglaje fine pentru performanță optimă",
-    "Consultanță pentru mentenanță preventivă",
-    "Servicii de urgență pentru vehicule de curse"
+    "Advanced diagnostics for modified vehicles",
+    "Complete periodic inspections",
+    "Replacement of performance parts",
+    "Fine adjustments for consistent performance",
+    "Advice on preventive maintenance",
+    "Urgent service for race vehicles"
   ];
 
   const benefits = [
-    "Fiabilitate crescută a vehiculului",
-    "Performanță optimă menținută",
-    "Prevenire defecțiuni costisitoare",
-    "Expertiză specializată pentru mașini modificate",
-    "Piese originale și aftermarket de calitate",
-    "Garanție pentru serviciile efectuate"
+    "Greater vehicle reliability",
+    "Performance kept at its best",
+    "Prevention of costly failures",
+    "Specialist knowledge of modified cars",
+    "Quality OEM and aftermarket parts",
+    "Warranty on the work carried out"
   ];
 
   const processSteps = [
     {
       step: 1,
-      title: "Diagnostic Complet",
-      description: "Efectuăm un diagnostic detaliat pentru a identifica orice probleme sau zone de îmbunătățire."
+      title: "Full diagnosis",
+      description: "We run a detailed diagnosis to find any problems or areas that can be improved."
     },
     {
       step: 2,
-      title: "Planificare Servicii",
-      description: "Elaborăm un plan de mentenanță personalizat bazat pe utilizarea și modificările vehiculului tău."
+      title: "Service planning",
+      description: "We build a maintenance plan around how you use the vehicle and what has been modified."
     },
     {
       step: 3,
-      title: "Executare Servicii",
-      description: "Echipa noastră execută serviciile necesare cu piese de calitate și echipamente profesionale."
+      title: "Carrying out the work",
+      description: "Our team completes the required work with quality parts and professional equipment."
     },
     {
       step: 4,
-      title: "Verificare Finală",
-      description: "Testăm vehiculul pentru a ne asigura că totul funcționează perfect și oferim recomandări pentru viitor."
+      title: "Final check",
+      description: "We test the vehicle to make sure everything works, and we recommend the next steps."
     }
   ];
 
   const faqItems = [
     {
-      question: "Ce servicii de mentenanță oferiți?",
-      answer: "Oferim diagnostic avansat, verificări periodice, înlocuire piese, reglaje fine și servicii de urgență pentru vehicule modificate. Fiecare serviciu este adaptat nevoilor specifice ale mașinii tale."
+      question: "What maintenance services do you offer?",
+      answer: "We offer advanced diagnostics, periodic inspections, parts replacement, fine adjustments and urgent service for modified vehicles. Each job is matched to your car."
     },
     {
-      question: "Cât de des ar trebui să verific mașina modificată?",
-      answer: "Pentru vehicule modificate, recomandăm verificări la fiecare 5.000-10.000 km sau la 6 luni, în funcție de utilizare. Pentru mașini de curse, verificările sunt mai frecvente."
+      question: "How often should I have a modified car checked?",
+      answer: "For modified vehicles, we recommend a check every 5,000-10,000 km or every 6 months, depending on use. Race cars need more frequent checks."
     },
     {
-      question: "Folosiți piese originale sau aftermarket?",
-      answer: "Folosim atât piese originale cât și piese aftermarket de înaltă calitate, în funcție de nevoile vehiculului și bugetul tău. Recomandăm întotdeauna cea mai bună opțiune pentru fiecare situație."
+      question: "Do you use OEM or aftermarket parts?",
+      answer: "We use both OEM parts and high-quality aftermarket parts, depending on the vehicle and your budget. We always recommend the best option for the job."
     },
     {
-      question: "Oferiți garanție pentru serviciile de mentenanță?",
-      answer: "Da, oferim garanție pentru toate serviciile efectuate și pentru piesele montate. Durata garanției depinde de tipul de serviciu și piesă."
+      question: "Do you warranty maintenance work?",
+      answer: "Yes. We warranty all work carried out and the parts we fit. The warranty period depends on the service and the part."
     },
     {
-      question: "Pot programa o verificare preventivă?",
-      answer: "Absolut! Recomandăm verificări periodice pentru a preveni probleme costisitoare și pentru a menține performanța optimă a vehiculului tău."
+      question: "Can I book a preventive inspection?",
+      answer: "Yes. We recommend periodic checks to prevent costly problems and keep the vehicle performing well."
     }
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="Mentenanță Specializată Auto - Servicii Profesionale | DROSU Engineering Valcea"
-        description="Servicii complete de mentenanță specializată pentru vehicule modificate în Râmnicu Vâlcea. Diagnostic avansat, verificări periodice, înlocuire piese. Prețuri de la 200 RON."
-        keywords="mentenanță auto, diagnostic auto, verificări auto, servicii auto valcea, mentenanță mașini modificate, atelier auto valcea, service auto valcea"
+        title="Specialist Car Maintenance - Professional Services | DROSU Engineering"
+        description="Complete specialist maintenance for modified vehicles. Advanced diagnostics, periodic inspections, parts replacement. Prices from 200 RON."
+        keywords="car maintenance, car diagnostics, vehicle inspections, modified car maintenance, performance workshop"
         url="https://www.drosuengineering.com/servicii/mentenanta-specializata"
         serviceSchema={{
-          name: "Mentenanță Specializată",
-          description: "Servicii complete de mentenanță pentru vehiculele modificate cu diagnostic avansat și piese de calitate",
+          name: "Specialist maintenance",
+          description: "Complete maintenance for modified vehicles with advanced diagnostics and quality parts",
           serviceType: "Auto Maintenance Service",
-          areaServed: "Râmnicu Vâlcea",
+          areaServed: "Country",
           provider: {
             name: "DROSU Engineering"
           }
         }}
         faqSchema={faqItems}
         breadcrumbs={[
-          { name: "Servicii", url: "/#services" },
-          { name: "Mentenanță Specializată", url: "/servicii/mentenanta-specializata" }
+          { name: "Services", url: "/#services" },
+          { name: "Specialist maintenance", url: "/servicii/mentenanta-specializata" }
         ]}
         isLocalBusiness={true}
       />
@@ -104,23 +104,22 @@ const MentenantaSpecializata = () => {
       <div className="pt-24 pb-16">
         <div className="container mx-auto px-6 xl:max-w-[1320px] 2xl:max-w-[1500px]">
           <Breadcrumbs items={[
-            { name: "Servicii", url: "/#services" },
-            { name: "Mentenanță Specializată", url: "/servicii/mentenanta-specializata" }
+            { name: "Services", url: "/#services" },
+            { name: "Specialist maintenance", url: "/servicii/mentenanta-specializata" }
           ]} />
 
           <div className="max-w-4xl mx-auto">
-            {/* Hero Section */}
             <div className="text-center mb-16">
               <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-primary rounded-full mb-6">
                 <Settings2 className="w-10 h-10 text-performance-red" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-chrome-white mb-6">
-                Mentenanță Specializată - 
-                <span className="text-performance-red"> Fiabilitate Maximă</span>
+                Specialist maintenance - 
+                <span className="text-performance-red"> maximum reliability</span>
               </h1>
               <p className="text-xl text-steel-gray mb-8 max-w-3xl mx-auto">
-                Servicii complete de mentenanță pentru vehiculele modificate cu diagnostic avansat, 
-                verificări periodice și piese de calitate superioară.
+                Complete maintenance for modified vehicles, with advanced diagnostics, 
+                periodic inspections and high-quality parts.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
@@ -130,7 +129,7 @@ const MentenantaSpecializata = () => {
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
-                  Solicită Ofertă
+                  Request a quote
                 </Button>
                 <Button 
                   variant="outline" 
@@ -140,16 +139,15 @@ const MentenantaSpecializata = () => {
                 >
                   <Link to="/#services">
                     <ArrowLeft className="mr-2 h-5 w-5" />
-                    Înapoi la Servicii
+                    Back to services
                   </Link>
                 </Button>
               </div>
             </div>
 
-            {/* Features Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Ce Include Serviciul
+                What the service includes
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {features.map((feature, index) => (
@@ -161,10 +159,9 @@ const MentenantaSpecializata = () => {
               </div>
             </div>
 
-            {/* Benefits Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Beneficii
+                Benefits
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {benefits.map((benefit, index) => (
@@ -176,10 +173,9 @@ const MentenantaSpecializata = () => {
               </div>
             </div>
 
-            {/* Process Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Procesul de Lucru
+                How we work
               </h2>
               <div className="space-y-6">
                 {processSteps.map((step) => (
@@ -196,10 +192,9 @@ const MentenantaSpecializata = () => {
               </div>
             </div>
 
-            {/* FAQ Section */}
             <div className="mb-16">
               <h2 className="text-3xl font-bold text-chrome-white mb-8 text-center">
-                Întrebări Frecvente
+                Frequently asked questions
               </h2>
               <div className="space-y-4">
                 {faqItems.map((faq, index) => (
@@ -211,13 +206,12 @@ const MentenantaSpecializata = () => {
               </div>
             </div>
 
-            {/* CTA Section */}
             <div className="text-center p-8 bg-gradient-to-r from-performance-red/20 to-performance-orange/20 border border-performance-red rounded-lg">
               <h2 className="text-2xl font-bold text-chrome-white mb-4">
-                Gata să Menții Mașina Ta în Stare Perfectă?
+                Ready to keep your car in top condition?
               </h2>
               <p className="text-steel-gray mb-6">
-                Contactează-ne pentru o programare și ofertă personalizată pentru mentenanța vehiculului tău.
+                Contact us to book maintenance and get a quote for your vehicle.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
@@ -227,7 +221,7 @@ const MentenantaSpecializata = () => {
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
                 >
-                  Solicită Ofertă
+                  Request a quote
                 </Button>
                 <Button 
                   variant="outline" 
@@ -235,7 +229,7 @@ const MentenantaSpecializata = () => {
                   className="border-chrome-white text-chrome-white hover:bg-chrome-white hover:text-background"
                   asChild
                 >
-                  <Link to="/#services">Vezi Toate Serviciile</Link>
+                  <Link to="/#services">See all services</Link>
                 </Button>
               </div>
             </div>

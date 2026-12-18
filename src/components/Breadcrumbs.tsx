@@ -11,7 +11,7 @@ interface BreadcrumbsProps {
 }
 
 const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
-  const allItems = [{ name: "Acasă", url: "/" }, ...items];
+  const allItems = [{ name: "Home", url: "/" }, ...items];
 
   return (
     <nav aria-label="Breadcrumb" className="mb-10">
@@ -25,7 +25,7 @@ const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items }) => {
                 <Link
                   to={item.url}
                   className="flex items-center hover:text-white transition-colors"
-                  aria-label="Acasă"
+                  aria-label="Home"
                 >
                   <Home className="w-4 h-4" />
                 </Link>

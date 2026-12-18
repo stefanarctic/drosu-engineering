@@ -15,9 +15,9 @@ const NotFound = () => {
     <div className="min-h-screen flex items-center justify-center bg-background">
       <div className="text-center">
         <h1 className="text-4xl font-bold text-chrome-white mb-4">404</h1>
-        <p className="text-xl text-steel-gray mb-4">Pagina nu a fost găsită</p>
+        <p className="text-xl text-steel-gray mb-4">Page not found</p>
         <a href="/" className="text-performance-red hover:text-chrome-white underline transition-colors">
-          Înapoi la Pagina Principală
+          Back to the homepage
         </a>
       </div>
     </div>

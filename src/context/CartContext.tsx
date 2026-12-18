@@ -79,11 +79,11 @@ export function CartProvider({ children }: { children: ReactNode }) {
       );
       const total = current.reduce((a, b) => a + b.priceNum * b.qty, 0);
       const note = [
-        "Cerere comandă piese:",
+        "Parts order request:",
         ...lines,
         `Subtotal: ${formatMoney(total)}`,
         "",
-        "Vehicul / note montaj:",
+        "Vehicle / fitment notes:",
       ].join("\n");
       setGoalsPrefill(note);
       return current;

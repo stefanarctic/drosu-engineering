@@ -48,7 +48,7 @@ const ImageOptimized: React.FC<ImageOptimizedProps> = ({
         style={{ width, height }}
         aria-label={alt}
       >
-        <span className="text-steel-gray text-sm">Imagine indisponibilă</span>
+        <span className="text-steel-gray text-sm">Image unavailable</span>
       </div>
     );
   }

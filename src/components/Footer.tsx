@@ -11,23 +11,23 @@ const Footer = () => {
             className="h-auto w-[200px] mb-[22px]"
           />
           <p className="text-sm leading-relaxed text-demo-dim max-w-[280px]">
-            Modificări de performanță pentru stradă și proiecte de curse
-            personalizate.
+            Performance modifications for the street and custom race
+            projects.
           </p>
         </div>
         <div>
           <div className="font-mono text-[11px] tracking-[0.16em] text-demo-dim uppercase mb-4">
-            Navigare
+            Navigation
           </div>
           <div className="flex flex-col gap-3 text-[15px] text-demo-muted">
             <a href="/#capabilities" className="foot-link">
-              Despre
+              About
             </a>
             <a href="/#services" className="foot-link">
-              Servicii
+              Services
             </a>
             <a href="/#proiecte" className="foot-link">
-              Proiecte
+              Projects
             </a>
             <a href="/#shop" className="foot-link">
               Shop
@@ -46,7 +46,7 @@ const Footer = () => {
           </div>
           <div className="flex flex-col gap-3 text-[15px] text-demo-muted">
             <a href="#contact" className="foot-link">
-              Solicită o ofertă
+              Request a quote
             </a>
             <a
               href="https://www.youtube.com/@Drosu_Engineering"
@@ -60,8 +60,8 @@ const Footer = () => {
         </div>
       </div>
       <div className="max-w-[1280px] mx-auto px-5 md:px-10 py-5 border-t border-white/10 flex flex-col sm:flex-row gap-2 sm:justify-between text-[12px] text-demo-dim font-mono tracking-wide">
-        <span>© 2026 Drosu Engineering. Toate drepturile rezervate.</span>
-        <span>Performanță · Fabricație · Tuning</span>
+        <span>© 2026 Drosu Engineering. All rights reserved.</span>
+        <span>Performance · Fabrication · Tuning</span>
       </div>
     </footer>
   );

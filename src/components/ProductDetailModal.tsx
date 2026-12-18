@@ -31,7 +31,7 @@ const ProductDetailModal = () => {
               type="button"
               onClick={closeDetail}
               className="text-[#5A5A60] hover:text-white text-lg leading-none"
-              aria-label="Închide"
+              aria-label="Close"
             >
               ✕
             </button>
@@ -66,7 +66,7 @@ const ProductDetailModal = () => {
                 closeDetail();
               }}
             >
-              Adaugă în coș
+              Add to cart
             </button>
           </div>
         </div>
