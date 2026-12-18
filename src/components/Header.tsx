@@ -98,16 +98,6 @@ const Header = () => {
               </a>
             );
           })}
-          <a
-            href="#contact"
-            className="btn-fill bg-white text-demo-bg font-semibold text-[14px] px-5 py-2"
-            onClick={(e) => {
-              e.preventDefault();
-              scrollTo("#contact");
-            }}
-          >
-            Contact
-          </a>
         </div>
       </nav>
     </header>
