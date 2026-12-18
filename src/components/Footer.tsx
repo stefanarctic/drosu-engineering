@@ -1,4 +1,4 @@
-import logo from "@/assets/demo/logo.png";
+import logo from "@/assets/drosu-wordmark.png";
 
 const Footer = () => {
   return (
@@ -7,8 +7,8 @@ const Footer = () => {
         <div>
           <img
             src={logo}
-            alt="Drosu Engineering"
-            className="h-8 w-auto mb-[22px]"
+            alt="DROSU Engineering"
+            className="h-auto w-[200px] mb-[22px]"
           />
           <p className="text-sm leading-relaxed text-demo-dim max-w-[280px]">
             Modificări de performanță pentru stradă și proiecte de curse

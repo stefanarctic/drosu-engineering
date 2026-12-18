@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
-import logo from "@/assets/demo/logo.png";
+import logo from "@/assets/drosu-wordmark.png";
 
 const navItems = [
   { name: "Acasă", href: "#home" },
@@ -81,10 +81,14 @@ const Header = () => {
           }}
           className="flex items-center"
         >
-          <img src={logo} alt="Drosu Engineering" className="h-[34px] w-auto" />
+          <img
+            src={logo}
+            alt="DROSU Engineering"
+            className="h-auto w-[168px] sm:w-[210px] xl:w-[250px]"
+          />
         </a>
 
-        <div className="hidden lg:flex items-center gap-6 text-[15px] tracking-[0.01em]">
+        <div className="hidden lg:flex items-center gap-3 xl:gap-5 text-[15px] tracking-[0.01em]">
           {navItems.map((item) => {
             const id = item.href.replace("#", "");
             const active = activeId === id;
